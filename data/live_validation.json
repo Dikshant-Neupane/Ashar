@@ -1,0 +1,2965 @@
+{
+ "eval_years": [
+  2023,
+  2024,
+  2025
+ ],
+ "pooled": {
+  "7": {
+   "uncorrected": {
+    "n": 5556,
+    "brier": 0.106223,
+    "skill_vs_climatology": 0.05478,
+    "auc": 0.881636,
+    "ece": 0.059493
+   },
+   "corrected": {
+    "n": 5556,
+    "brier": 0.104865,
+    "skill_vs_climatology": 0.066867,
+    "auc": 0.885382,
+    "ece": 0.064049
+   },
+   "era5_reference": {
+    "n": 5556,
+    "brier": 0.103878,
+    "skill_vs_climatology": 0.075642,
+    "auc": 0.888901,
+    "ece": 0.067525
+   },
+   "climatology": {
+    "n": 5556,
+    "brier": 0.112379,
+    "skill_vs_climatology": 0.0,
+    "auc": 0.852986,
+    "ece": 0.052553
+   }
+  },
+  "14": {
+   "uncorrected": {
+    "n": 5556,
+    "brier": 0.137162,
+    "skill_vs_climatology": 0.057417,
+    "auc": 0.892082,
+    "ece": 0.094121
+   },
+   "corrected": {
+    "n": 5556,
+    "brier": 0.137375,
+    "skill_vs_climatology": 0.055948,
+    "auc": 0.893547,
+    "ece": 0.099626
+   },
+   "era5_reference": {
+    "n": 5556,
+    "brier": 0.137081,
+    "skill_vs_climatology": 0.057972,
+    "auc": 0.894218,
+    "ece": 0.099573
+   },
+   "climatology": {
+    "n": 5556,
+    "brier": 0.145517,
+    "skill_vs_climatology": 0.0,
+    "auc": 0.870242,
+    "ece": 0.084662
+   }
+  }
+ },
+ "by_belt": {
+  "hill": {
+   "7": {
+    "uncorrected": {
+     "n": 2647,
+     "brier": 0.100131,
+     "skill_vs_climatology": 0.059716,
+     "auc": 0.901136,
+     "ece": 0.071601
+    },
+    "corrected": {
+     "n": 2647,
+     "brier": 0.099291,
+     "skill_vs_climatology": 0.067602,
+     "auc": 0.900538,
+     "ece": 0.065559
+    },
+    "era5_reference": {
+     "n": 2647,
+     "brier": 0.098554,
+     "skill_vs_climatology": 0.074527,
+     "auc": 0.903254,
+     "ece": 0.076494
+    },
+    "climatology": {
+     "n": 2647,
+     "brier": 0.10649,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.882414,
+     "ece": 0.058249
+    }
+   },
+   "14": {
+    "uncorrected": {
+     "n": 2647,
+     "brier": 0.129085,
+     "skill_vs_climatology": 0.036955,
+     "auc": 0.9047,
+     "ece": 0.097989
+    },
+    "corrected": {
+     "n": 2647,
+     "brier": 0.129465,
+     "skill_vs_climatology": 0.034125,
+     "auc": 0.904209,
+     "ece": 0.096344
+    },
+    "era5_reference": {
+     "n": 2647,
+     "brier": 0.128329,
+     "skill_vs_climatology": 0.042596,
+     "auc": 0.90534,
+     "ece": 0.1045
+    },
+    "climatology": {
+     "n": 2647,
+     "brier": 0.134039,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.889171,
+     "ece": 0.09035
+    }
+   }
+  },
+  "inner-terai": {
+   "7": {
+    "uncorrected": {
+     "n": 720,
+     "brier": 0.103754,
+     "skill_vs_climatology": 0.129884,
+     "auc": 0.891232,
+     "ece": 0.079439
+    },
+    "corrected": {
+     "n": 720,
+     "brier": 0.103749,
+     "skill_vs_climatology": 0.129928,
+     "auc": 0.893,
+     "ece": 0.092368
+    },
+    "era5_reference": {
+     "n": 720,
+     "brier": 0.102096,
+     "skill_vs_climatology": 0.143787,
+     "auc": 0.897883,
+     "ece": 0.090515
+    },
+    "climatology": {
+     "n": 720,
+     "brier": 0.119241,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.815482,
+     "ece": 0.075218
+    }
+   },
+   "14": {
+    "uncorrected": {
+     "n": 720,
+     "brier": 0.127581,
+     "skill_vs_climatology": 0.1651,
+     "auc": 0.927824,
+     "ece": 0.137312
+    },
+    "corrected": {
+     "n": 720,
+     "brier": 0.130245,
+     "skill_vs_climatology": 0.147667,
+     "auc": 0.92747,
+     "ece": 0.143107
+    },
+    "era5_reference": {
+     "n": 720,
+     "brier": 0.136181,
+     "skill_vs_climatology": 0.108822,
+     "auc": 0.912186,
+     "ece": 0.130386
+    },
+    "climatology": {
+     "n": 720,
+     "brier": 0.15281,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.863024,
+     "ece": 0.119285
+    }
+   }
+  },
+  "terai": {
+   "7": {
+    "uncorrected": {
+     "n": 1897,
+     "brier": 0.114107,
+     "skill_vs_climatology": 0.043173,
+     "auc": 0.866805,
+     "ece": 0.10919
+    },
+    "corrected": {
+     "n": 1897,
+     "brier": 0.111311,
+     "skill_vs_climatology": 0.066623,
+     "auc": 0.872935,
+     "ece": 0.104417
+    },
+    "era5_reference": {
+     "n": 1897,
+     "brier": 0.109075,
+     "skill_vs_climatology": 0.085369,
+     "auc": 0.879842,
+     "ece": 0.101694
+    },
+    "climatology": {
+     "n": 1897,
+     "brier": 0.119256,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.813243,
+     "ece": 0.080066
+    }
+   },
+   "14": {
+    "uncorrected": {
+     "n": 1897,
+     "brier": 0.155612,
+     "skill_vs_climatology": 0.047209,
+     "auc": 0.877269,
+     "ece": 0.147006
+    },
+    "corrected": {
+     "n": 1897,
+     "brier": 0.154804,
+     "skill_vs_climatology": 0.05215,
+     "auc": 0.879734,
+     "ece": 0.148972
+    },
+    "era5_reference": {
+     "n": 1897,
+     "brier": 0.15371,
+     "skill_vs_climatology": 0.05885,
+     "auc": 0.884694,
+     "ece": 0.152133
+    },
+    "climatology": {
+     "n": 1897,
+     "brier": 0.163322,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.844415,
+     "ece": 0.121831
+    }
+   }
+  },
+  "valley": {
+   "7": {
+    "uncorrected": {
+     "n": 292,
+     "brier": 0.116313,
+     "skill_vs_climatology": -0.116623,
+     "auc": 0.937548,
+     "ece": 0.147837
+    },
+    "corrected": {
+     "n": 292,
+     "brier": 0.116263,
+     "skill_vs_climatology": -0.116144,
+     "auc": 0.935191,
+     "ece": 0.144997
+    },
+    "era5_reference": {
+     "n": 292,
+     "brier": 0.122782,
+     "skill_vs_climatology": -0.178727,
+     "auc": 0.90296,
+     "ece": 0.114414
+    },
+    "climatology": {
+     "n": 292,
+     "brier": 0.104165,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.947529,
+     "ece": 0.134358
+    }
+   },
+   "14": {
+    "uncorrected": {
+     "n": 292,
+     "brier": 0.114134,
+     "skill_vs_climatology": 0.015321,
+     "auc": 0.971888,
+     "ece": 0.220831
+    },
+    "corrected": {
+     "n": 292,
+     "brier": 0.113438,
+     "skill_vs_climatology": 0.02132,
+     "auc": 0.971888,
+     "ece": 0.21995
+    },
+    "era5_reference": {
+     "n": 292,
+     "brier": 0.110599,
+     "skill_vs_climatology": 0.045814,
+     "auc": 0.974182,
+     "ece": 0.216203
+    },
+    "climatology": {
+     "n": 292,
+     "brier": 0.11591,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.963043,
+     "ece": 0.182093
+    }
+   }
+  }
+ },
+ "by_year": {
+  "2023": {
+   "7": {
+    "uncorrected": {
+     "n": 1984,
+     "brier": 0.094419,
+     "skill_vs_climatology": 0.024102,
+     "auc": 0.925095,
+     "ece": 0.086938
+    },
+    "corrected": {
+     "n": 1984,
+     "brier": 0.092629,
+     "skill_vs_climatology": 0.042597,
+     "auc": 0.931629,
+     "ece": 0.097017
+    },
+    "era5_reference": {
+     "n": 1984,
+     "brier": 0.092422,
+     "skill_vs_climatology": 0.044742,
+     "auc": 0.934863,
+     "ece": 0.107066
+    },
+    "climatology": {
+     "n": 1984,
+     "brier": 0.096751,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.915587,
+     "ece": 0.087436
+    }
+   },
+   "14": {
+    "uncorrected": {
+     "n": 1984,
+     "brier": 0.111636,
+     "skill_vs_climatology": 0.026876,
+     "auc": 0.955974,
+     "ece": 0.163984
+    },
+    "corrected": {
+     "n": 1984,
+     "brier": 0.111471,
+     "skill_vs_climatology": 0.028316,
+     "auc": 0.957851,
+     "ece": 0.165564
+    },
+    "era5_reference": {
+     "n": 1984,
+     "brier": 0.112813,
+     "skill_vs_climatology": 0.016619,
+     "auc": 0.958721,
+     "ece": 0.171154
+    },
+    "climatology": {
+     "n": 1984,
+     "brier": 0.11472,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.951613,
+     "ece": 0.153147
+    }
+   }
+  },
+  "2024": {
+   "7": {
+    "uncorrected": {
+     "n": 1955,
+     "brier": 0.091545,
+     "skill_vs_climatology": 0.09321,
+     "auc": 0.924878,
+     "ece": 0.073161
+    },
+    "corrected": {
+     "n": 1955,
+     "brier": 0.090115,
+     "skill_vs_climatology": 0.10738,
+     "auc": 0.929162,
+     "ece": 0.076036
+    },
+    "era5_reference": {
+     "n": 1955,
+     "brier": 0.087949,
+     "skill_vs_climatology": 0.128828,
+     "auc": 0.935566,
+     "ece": 0.088782
+    },
+    "climatology": {
+     "n": 1955,
+     "brier": 0.100955,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.903478,
+     "ece": 0.076942
+    }
+   },
+   "14": {
+    "uncorrected": {
+     "n": 1955,
+     "brier": 0.110378,
+     "skill_vs_climatology": 0.082623,
+     "auc": 0.942675,
+     "ece": 0.115667
+    },
+    "corrected": {
+     "n": 1955,
+     "brier": 0.109801,
+     "skill_vs_climatology": 0.087424,
+     "auc": 0.945535,
+     "ece": 0.121773
+    },
+    "era5_reference": {
+     "n": 1955,
+     "brier": 0.107716,
+     "skill_vs_climatology": 0.10475,
+     "auc": 0.948953,
+     "ece": 0.123765
+    },
+    "climatology": {
+     "n": 1955,
+     "brier": 0.12032,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.93266,
+     "ece": 0.130215
+    }
+   }
+  },
+  "2025": {
+   "7": {
+    "uncorrected": {
+     "n": 1617,
+     "brier": 0.138452,
+     "skill_vs_climatology": 0.047565,
+     "auc": 0.788027,
+     "ece": 0.093779
+    },
+    "corrected": {
+     "n": 1617,
+     "brier": 0.13771,
+     "skill_vs_climatology": 0.052668,
+     "auc": 0.785573,
+     "ece": 0.092788
+    },
+    "era5_reference": {
+     "n": 1617,
+     "brier": 0.137194,
+     "skill_vs_climatology": 0.056217,
+     "auc": 0.787626,
+     "ece": 0.090189
+    },
+    "climatology": {
+     "n": 1617,
+     "brier": 0.145366,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.72846,
+     "ece": 0.06425
+    }
+   },
+   "14": {
+    "uncorrected": {
+     "n": 1617,
+     "brier": 0.200862,
+     "skill_vs_climatology": 0.060375,
+     "auc": 0.763835,
+     "ece": 0.151865
+    },
+    "corrected": {
+     "n": 1617,
+     "brier": 0.202498,
+     "skill_vs_climatology": 0.052722,
+     "auc": 0.759645,
+     "ece": 0.148581
+    },
+    "era5_reference": {
+     "n": 1617,
+     "brier": 0.202359,
+     "skill_vs_climatology": 0.053369,
+     "auc": 0.760082,
+     "ece": 0.164579
+    },
+    "climatology": {
+     "n": 1617,
+     "brier": 0.213768,
+     "skill_vs_climatology": 0.0,
+     "auc": 0.701396,
+     "ece": 0.124021
+    }
+   }
+  }
+ },
+ "source_crossed_threshold_before_era_onset": {
+  "uncorrected": 262,
+  "corrected": 237,
+  "instances": 5556
+ },
+ "factors_by_eval_year": {
+  "2023": {
+   "Achham": {
+    "factor": 1.113292,
+    "district_ratio": 0.887407,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Arghakhanchi": {
+    "factor": 1.321699,
+    "district_ratio": 1.304222,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Baglung": {
+    "factor": 1.157889,
+    "district_ratio": 0.976601,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Baitadi": {
+    "factor": 1.242972,
+    "district_ratio": 1.146768,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Banke": {
+    "factor": 0.623953,
+    "district_ratio": 0.540561,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Bara": {
+    "factor": 0.688068,
+    "district_ratio": 0.668789,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Bardiya": {
+    "factor": 0.63112,
+    "district_ratio": 0.554895,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Bhaktapur": {
+    "factor": 1.097806,
+    "district_ratio": 1.109622,
+    "belt_ratio": 1.08599,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Bhojpur": {
+    "factor": 1.656839,
+    "district_ratio": 1.974501,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Chitwan": {
+    "factor": 1.03154,
+    "district_ratio": 0.992736,
+    "belt_ratio": 1.070344,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Dadeldhura": {
+    "factor": 1.224492,
+    "district_ratio": 1.109808,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Dailekh": {
+    "factor": 1.161459,
+    "district_ratio": 0.983741,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Dang": {
+    "factor": 1.168668,
+    "district_ratio": 1.266992,
+    "belt_ratio": 1.070344,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Dhankuta": {
+    "factor": 1.256148,
+    "district_ratio": 1.17312,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Dhanusha": {
+    "factor": 0.673353,
+    "district_ratio": 0.639361,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Doti": {
+    "factor": 1.710816,
+    "district_ratio": 2.082455,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Gulmi": {
+    "factor": 1.350844,
+    "district_ratio": 1.362512,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Jajarkot": {
+    "factor": 1.335821,
+    "district_ratio": 1.332465,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Jhapa": {
+    "factor": 0.69725,
+    "district_ratio": 0.687154,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Kailali": {
+    "factor": 0.674261,
+    "district_ratio": 0.641175,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Kanchanpur": {
+    "factor": 0.808039,
+    "district_ratio": 0.908732,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Kapilvastu": {
+    "factor": 0.762199,
+    "district_ratio": 0.817052,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Kaski": {
+    "factor": 1.740203,
+    "district_ratio": 2.141229,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Kathmandu": {
+    "factor": 1.067998,
+    "district_ratio": 1.050006,
+    "belt_ratio": 1.08599,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Kavrepalanchok": {
+    "factor": 1.26372,
+    "district_ratio": 1.188263,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Khotang": {
+    "factor": 1.455327,
+    "district_ratio": 1.571477,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Lalitpur": {
+    "factor": 1.094085,
+    "district_ratio": 1.10218,
+    "belt_ratio": 1.08599,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Lamjung": {
+    "factor": 1.180428,
+    "district_ratio": 1.02168,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Makwanpur": {
+    "factor": 1.014204,
+    "district_ratio": 0.958063,
+    "belt_ratio": 1.070344,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Morang": {
+    "factor": 0.735025,
+    "district_ratio": 0.762704,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Nawalpur": {
+    "factor": 1.044681,
+    "district_ratio": 1.019019,
+    "belt_ratio": 1.070344,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Nuwakot": {
+    "factor": 1.698888,
+    "district_ratio": 2.058599,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Okhaldhunga": {
+    "factor": 1.515279,
+    "district_ratio": 1.691382,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Palpa": {
+    "factor": 1.329544,
+    "district_ratio": 1.319911,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Parasi": {
+    "factor": 0.747405,
+    "district_ratio": 0.787463,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Parbat": {
+    "factor": 1.293806,
+    "district_ratio": 1.248436,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Parsa": {
+    "factor": 0.702035,
+    "district_ratio": 0.696724,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Pyuthan": {
+    "factor": 1.350845,
+    "district_ratio": 1.362513,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Rautahat": {
+    "factor": 0.721068,
+    "district_ratio": 0.734789,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Rolpa": {
+    "factor": 1.793587,
+    "district_ratio": 2.247996,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Rupandehi": {
+    "factor": 0.729561,
+    "district_ratio": 0.751775,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Salyan": {
+    "factor": 1.318502,
+    "district_ratio": 1.297826,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Saptari": {
+    "factor": 0.775188,
+    "district_ratio": 0.84303,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Sarlahi": {
+    "factor": 0.687785,
+    "district_ratio": 0.668225,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Sindhuli": {
+    "factor": 1.40897,
+    "district_ratio": 1.747596,
+    "belt_ratio": 1.070344,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Siraha": {
+    "factor": 0.651677,
+    "district_ratio": 0.596007,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Sunsari": {
+    "factor": 0.698587,
+    "district_ratio": 0.689828,
+    "belt_ratio": 0.707346,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Surkhet": {
+    "factor": 1.303045,
+    "district_ratio": 1.535745,
+    "belt_ratio": 1.070344,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Syangja": {
+    "factor": 1.222602,
+    "district_ratio": 1.106027,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Terhathum": {
+    "factor": 1.004579,
+    "district_ratio": 0.669981,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Udayapur": {
+    "factor": 0.802163,
+    "district_ratio": 0.533983,
+    "belt_ratio": 1.070344,
+    "fit_years": [
+     2022
+    ]
+   },
+   "Western Rukum": {
+    "factor": 1.361118,
+    "district_ratio": 1.383059,
+    "belt_ratio": 1.339177,
+    "fit_years": [
+     2022
+    ]
+   }
+  },
+  "2024": {
+   "Achham": {
+    "factor": 1.139679,
+    "district_ratio": 0.900981,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Arghakhanchi": {
+    "factor": 1.399018,
+    "district_ratio": 1.41966,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Baglung": {
+    "factor": 1.20264,
+    "district_ratio": 1.026904,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Baitadi": {
+    "factor": 1.301262,
+    "district_ratio": 1.224146,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Banke": {
+    "factor": 0.786769,
+    "district_ratio": 0.806413,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Bara": {
+    "factor": 0.705399,
+    "district_ratio": 0.643671,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Bardiya": {
+    "factor": 0.749735,
+    "district_ratio": 0.732343,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Bhaktapur": {
+    "factor": 1.114656,
+    "district_ratio": 1.145897,
+    "belt_ratio": 1.083415,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Bhojpur": {
+    "factor": 1.740805,
+    "district_ratio": 2.103232,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Chitwan": {
+    "factor": 1.124823,
+    "district_ratio": 1.121993,
+    "belt_ratio": 1.127654,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Dadeldhura": {
+    "factor": 1.28292,
+    "district_ratio": 1.187463,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Dailekh": {
+    "factor": 1.221413,
+    "district_ratio": 1.06445,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Dang": {
+    "factor": 1.288871,
+    "district_ratio": 1.450087,
+    "belt_ratio": 1.127654,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Dhankuta": {
+    "factor": 1.323009,
+    "district_ratio": 1.267641,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Dhanusha": {
+    "factor": 0.761563,
+    "district_ratio": 0.755999,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Doti": {
+    "factor": 1.791245,
+    "district_ratio": 2.204114,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Gulmi": {
+    "factor": 1.370155,
+    "district_ratio": 1.361933,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Jajarkot": {
+    "factor": 1.435467,
+    "district_ratio": 1.492558,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Jhapa": {
+    "factor": 0.748001,
+    "district_ratio": 0.728876,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Kailali": {
+    "factor": 0.806288,
+    "district_ratio": 0.845449,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Kanchanpur": {
+    "factor": 0.851346,
+    "district_ratio": 0.935566,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Kapilvastu": {
+    "factor": 0.806186,
+    "district_ratio": 0.845246,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Kaski": {
+    "factor": 1.72954,
+    "district_ratio": 2.080702,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Kathmandu": {
+    "factor": 1.06855,
+    "district_ratio": 1.053685,
+    "belt_ratio": 1.083415,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Kavrepalanchok": {
+    "factor": 1.234246,
+    "district_ratio": 1.090116,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Khotang": {
+    "factor": 1.473496,
+    "district_ratio": 1.568615,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Lalitpur": {
+    "factor": 1.070149,
+    "district_ratio": 1.056883,
+    "belt_ratio": 1.083415,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Lamjung": {
+    "factor": 1.160232,
+    "district_ratio": 0.942088,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Makwanpur": {
+    "factor": 1.114678,
+    "district_ratio": 1.101702,
+    "belt_ratio": 1.127654,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Morang": {
+    "factor": 0.781182,
+    "district_ratio": 0.795238,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Nawalpur": {
+    "factor": 1.074136,
+    "district_ratio": 1.020618,
+    "belt_ratio": 1.127654,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Nuwakot": {
+    "factor": 1.696633,
+    "district_ratio": 2.014889,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Okhaldhunga": {
+    "factor": 1.528117,
+    "district_ratio": 1.677856,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Palpa": {
+    "factor": 1.423822,
+    "district_ratio": 1.469267,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Parasi": {
+    "factor": 0.749304,
+    "district_ratio": 0.731482,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Parbat": {
+    "factor": 1.348863,
+    "district_ratio": 1.31935,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Parsa": {
+    "factor": 0.731102,
+    "district_ratio": 0.695077,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Pyuthan": {
+    "factor": 1.43256,
+    "district_ratio": 1.486744,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Rautahat": {
+    "factor": 0.796089,
+    "district_ratio": 0.825052,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Rolpa": {
+    "factor": 1.806059,
+    "district_ratio": 2.233741,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Rupandehi": {
+    "factor": 0.742312,
+    "district_ratio": 0.717497,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Salyan": {
+    "factor": 1.322448,
+    "district_ratio": 1.266519,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Saptari": {
+    "factor": 0.83801,
+    "district_ratio": 0.908893,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Sarlahi": {
+    "factor": 0.751305,
+    "district_ratio": 0.735483,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Sindhuli": {
+    "factor": 1.355469,
+    "district_ratio": 1.583283,
+    "belt_ratio": 1.127654,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Siraha": {
+    "factor": 0.741706,
+    "district_ratio": 0.716287,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Sunsari": {
+    "factor": 0.740103,
+    "district_ratio": 0.71308,
+    "belt_ratio": 0.767126,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Surkhet": {
+    "factor": 1.33825,
+    "district_ratio": 1.548847,
+    "belt_ratio": 1.127654,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Syangja": {
+    "factor": 1.320439,
+    "district_ratio": 1.262501,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Terhathum": {
+    "factor": 1.04325,
+    "district_ratio": 0.708124,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Udayapur": {
+    "factor": 0.854632,
+    "district_ratio": 0.58161,
+    "belt_ratio": 1.127654,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   },
+   "Western Rukum": {
+    "factor": 1.399334,
+    "district_ratio": 1.420291,
+    "belt_ratio": 1.378377,
+    "fit_years": [
+     2022,
+     2023
+    ]
+   }
+  },
+  "2025": {
+   "Achham": {
+    "factor": 1.097015,
+    "district_ratio": 0.84019,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Arghakhanchi": {
+    "factor": 1.402249,
+    "district_ratio": 1.450659,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Baglung": {
+    "factor": 1.175855,
+    "district_ratio": 0.997869,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Baitadi": {
+    "factor": 1.256102,
+    "district_ratio": 1.158363,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Banke": {
+    "factor": 0.800168,
+    "district_ratio": 0.80937,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Bara": {
+    "factor": 0.747616,
+    "district_ratio": 0.704265,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Bardiya": {
+    "factor": 0.765336,
+    "district_ratio": 0.739706,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Bhaktapur": {
+    "factor": 1.093171,
+    "district_ratio": 1.123763,
+    "belt_ratio": 1.062579,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Bhojpur": {
+    "factor": 1.669118,
+    "district_ratio": 1.984395,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Chitwan": {
+    "factor": 1.322207,
+    "district_ratio": 1.407209,
+    "belt_ratio": 1.237205,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Dadeldhura": {
+    "factor": 1.224665,
+    "district_ratio": 1.095489,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Dailekh": {
+    "factor": 1.23385,
+    "district_ratio": 1.113859,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Dang": {
+    "factor": 1.328658,
+    "district_ratio": 1.42011,
+    "belt_ratio": 1.237205,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Dhankuta": {
+    "factor": 1.396845,
+    "district_ratio": 1.43985,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Dhanusha": {
+    "factor": 0.770308,
+    "district_ratio": 0.74965,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Doti": {
+    "factor": 1.720059,
+    "district_ratio": 2.086279,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Gulmi": {
+    "factor": 1.331285,
+    "district_ratio": 1.30873,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Jajarkot": {
+    "factor": 1.420098,
+    "district_ratio": 1.486355,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Jhapa": {
+    "factor": 0.798444,
+    "district_ratio": 0.805922,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Kailali": {
+    "factor": 0.807107,
+    "district_ratio": 0.823248,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Kanchanpur": {
+    "factor": 0.816202,
+    "district_ratio": 0.841437,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Kapilvastu": {
+    "factor": 0.807523,
+    "district_ratio": 0.82408,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Kaski": {
+    "factor": 1.646078,
+    "district_ratio": 1.938317,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Kathmandu": {
+    "factor": 1.041772,
+    "district_ratio": 1.020965,
+    "belt_ratio": 1.062579,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Kavrepalanchok": {
+    "factor": 1.220486,
+    "district_ratio": 1.087132,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Khotang": {
+    "factor": 1.388173,
+    "district_ratio": 1.422505,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Lalitpur": {
+    "factor": 1.05596,
+    "district_ratio": 1.04934,
+    "belt_ratio": 1.062579,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Lamjung": {
+    "factor": 1.161422,
+    "district_ratio": 0.969003,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Makwanpur": {
+    "factor": 1.241306,
+    "district_ratio": 1.245407,
+    "belt_ratio": 1.237205,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Morang": {
+    "factor": 0.817353,
+    "district_ratio": 0.843739,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Nawalpur": {
+    "factor": 1.204111,
+    "district_ratio": 1.171017,
+    "belt_ratio": 1.237205,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Nuwakot": {
+    "factor": 1.611685,
+    "district_ratio": 1.86953,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Okhaldhunga": {
+    "factor": 1.551429,
+    "district_ratio": 1.749017,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Palpa": {
+    "factor": 1.451212,
+    "district_ratio": 1.548584,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Parasi": {
+    "factor": 0.775862,
+    "district_ratio": 0.760758,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Parbat": {
+    "factor": 1.291294,
+    "district_ratio": 1.228748,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Parsa": {
+    "factor": 0.771603,
+    "district_ratio": 0.75224,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Pyuthan": {
+    "factor": 1.398533,
+    "district_ratio": 1.443227,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Rautahat": {
+    "factor": 0.847134,
+    "district_ratio": 0.903302,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Rolpa": {
+    "factor": 1.740732,
+    "district_ratio": 2.127625,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Rupandehi": {
+    "factor": 0.768624,
+    "district_ratio": 0.746282,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Salyan": {
+    "factor": 1.283535,
+    "district_ratio": 1.213231,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Saptari": {
+    "factor": 0.838389,
+    "district_ratio": 0.885812,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Sarlahi": {
+    "factor": 0.783759,
+    "district_ratio": 0.776551,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Sindhuli": {
+    "factor": 1.415981,
+    "district_ratio": 1.594757,
+    "belt_ratio": 1.237205,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Siraha": {
+    "factor": 0.749929,
+    "district_ratio": 0.708892,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Sunsari": {
+    "factor": 0.785519,
+    "district_ratio": 0.780071,
+    "belt_ratio": 0.790967,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Surkhet": {
+    "factor": 1.408462,
+    "district_ratio": 1.579718,
+    "belt_ratio": 1.237205,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Syangja": {
+    "factor": 1.302707,
+    "district_ratio": 1.251575,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Terhathum": {
+    "factor": 1.097162,
+    "district_ratio": 0.840483,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Udayapur": {
+    "factor": 0.92502,
+    "district_ratio": 0.612835,
+    "belt_ratio": 1.237205,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "Western Rukum": {
+    "factor": 1.366515,
+    "district_ratio": 1.37919,
+    "belt_ratio": 1.35384,
+    "fit_years": [
+     2022,
+     2023,
+     2024
+    ]
+   }
+  }
+ },
+ "bias_by_district": {
+  "Achham": {
+   "belt": "hill",
+   "season_era_total_mm": 4569.8,
+   "season_live_total_mm": 5067.8,
+   "live_to_era_ratio": 1.109,
+   "mean_bias_live_minus_era_mm_day": 1.0122,
+   "mae_mm_day": 6.9931,
+   "correlation": 0.6234,
+   "era_wet_day_rate": 0.7622,
+   "live_wet_day_rate": 0.7256,
+   "onset_diff_days_live_minus_era": [
+    2,
+    -1,
+    -5,
+    -21
+   ],
+   "onset_median_diff_days": -3.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Arghakhanchi": {
+   "belt": "hill",
+   "season_era_total_mm": 6891.7,
+   "season_live_total_mm": 4560.4,
+   "live_to_era_ratio": 0.6617,
+   "mean_bias_live_minus_era_mm_day": -4.7384,
+   "mae_mm_day": 9.2071,
+   "correlation": 0.557,
+   "era_wet_day_rate": 0.8821,
+   "live_wet_day_rate": 0.8293,
+   "onset_diff_days_live_minus_era": [
+    3,
+    0,
+    6,
+    48
+   ],
+   "onset_median_diff_days": 4.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Baglung": {
+   "belt": "hill",
+   "season_era_total_mm": 6528.5,
+   "season_live_total_mm": 6327.7,
+   "live_to_era_ratio": 0.9692,
+   "mean_bias_live_minus_era_mm_day": -0.4081,
+   "mae_mm_day": 10.9772,
+   "correlation": 0.4019,
+   "era_wet_day_rate": 0.8923,
+   "live_wet_day_rate": 0.8902,
+   "onset_diff_days_live_minus_era": [
+    14,
+    -6,
+    2,
+    2
+   ],
+   "onset_median_diff_days": 2.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Baitadi": {
+   "belt": "hill",
+   "season_era_total_mm": 4950.2,
+   "season_live_total_mm": 4111.7,
+   "live_to_era_ratio": 0.8306,
+   "mean_bias_live_minus_era_mm_day": -1.7043,
+   "mae_mm_day": 7.7819,
+   "correlation": 0.526,
+   "era_wet_day_rate": 0.7439,
+   "live_wet_day_rate": 0.7093,
+   "onset_diff_days_live_minus_era": [
+    -9,
+    -1,
+    -5,
+    2
+   ],
+   "onset_median_diff_days": -3.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Banke": {
+   "belt": "terai",
+   "season_era_total_mm": 2678.1,
+   "season_live_total_mm": 3156.1,
+   "live_to_era_ratio": 1.1785,
+   "mean_bias_live_minus_era_mm_day": 0.9715,
+   "mae_mm_day": 5.45,
+   "correlation": 0.4555,
+   "era_wet_day_rate": 0.5102,
+   "live_wet_day_rate": 0.5467,
+   "onset_diff_days_live_minus_era": [
+    -2,
+    -8,
+    3,
+    -2
+   ],
+   "onset_median_diff_days": -2.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Bara": {
+   "belt": "terai",
+   "season_era_total_mm": 3380.0,
+   "season_live_total_mm": 4583.2,
+   "live_to_era_ratio": 1.356,
+   "mean_bias_live_minus_era_mm_day": 2.4455,
+   "mae_mm_day": 6.7179,
+   "correlation": 0.555,
+   "era_wet_day_rate": 0.6484,
+   "live_wet_day_rate": 0.6951,
+   "onset_diff_days_live_minus_era": [
+    -29,
+    -10,
+    -20,
+    -8
+   ],
+   "onset_median_diff_days": -15.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Bardiya": {
+   "belt": "terai",
+   "season_era_total_mm": 2947.5,
+   "season_live_total_mm": 3831.7,
+   "live_to_era_ratio": 1.3,
+   "mean_bias_live_minus_era_mm_day": 1.7972,
+   "mae_mm_day": 6.476,
+   "correlation": 0.5244,
+   "era_wet_day_rate": 0.5041,
+   "live_wet_day_rate": 0.5793,
+   "onset_diff_days_live_minus_era": [
+    -35,
+    -6,
+    -1,
+    26
+   ],
+   "onset_median_diff_days": -3.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Bhaktapur": {
+   "belt": "valley",
+   "season_era_total_mm": 6923.0,
+   "season_live_total_mm": 6278.8,
+   "live_to_era_ratio": 0.9069,
+   "mean_bias_live_minus_era_mm_day": -1.3093,
+   "mae_mm_day": 9.2748,
+   "correlation": 0.5236,
+   "era_wet_day_rate": 0.9207,
+   "live_wet_day_rate": 0.8882,
+   "onset_diff_days_live_minus_era": [
+    11,
+    4,
+    7,
+    0
+   ],
+   "onset_median_diff_days": 5.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Bhojpur": {
+   "belt": "hill",
+   "season_era_total_mm": 9880.2,
+   "season_live_total_mm": 5093.9,
+   "live_to_era_ratio": 0.5156,
+   "mean_bias_live_minus_era_mm_day": -9.7283,
+   "mae_mm_day": 13.1835,
+   "correlation": 0.5451,
+   "era_wet_day_rate": 0.9695,
+   "live_wet_day_rate": 0.9411,
+   "onset_diff_days_live_minus_era": [
+    11,
+    55,
+    9
+   ],
+   "onset_median_diff_days": 11,
+   "onset_missed_or_extra_years": 1
+  },
+  "Chitwan": {
+   "belt": "inner-terai",
+   "season_era_total_mm": 6176.0,
+   "season_live_total_mm": 4076.7,
+   "live_to_era_ratio": 0.6601,
+   "mean_bias_live_minus_era_mm_day": -4.2669,
+   "mae_mm_day": 9.9742,
+   "correlation": 0.4158,
+   "era_wet_day_rate": 0.8537,
+   "live_wet_day_rate": 0.7033,
+   "onset_diff_days_live_minus_era": [
+    -13,
+    0,
+    8
+   ],
+   "onset_median_diff_days": 0,
+   "onset_missed_or_extra_years": 1
+  },
+  "Dadeldhura": {
+   "belt": "hill",
+   "season_era_total_mm": 5242.1,
+   "season_live_total_mm": 4701.6,
+   "live_to_era_ratio": 0.8969,
+   "mean_bias_live_minus_era_mm_day": -1.0986,
+   "mae_mm_day": 7.0096,
+   "correlation": 0.6269,
+   "era_wet_day_rate": 0.7785,
+   "live_wet_day_rate": 0.7988,
+   "onset_diff_days_live_minus_era": [
+    0,
+    1,
+    -3,
+    5
+   ],
+   "onset_median_diff_days": 0.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Dailekh": {
+   "belt": "hill",
+   "season_era_total_mm": 5539.8,
+   "season_live_total_mm": 4732.6,
+   "live_to_era_ratio": 0.8543,
+   "mean_bias_live_minus_era_mm_day": -1.6407,
+   "mae_mm_day": 7.4415,
+   "correlation": 0.567,
+   "era_wet_day_rate": 0.7866,
+   "live_wet_day_rate": 0.7419,
+   "onset_diff_days_live_minus_era": [
+    1,
+    4,
+    -5,
+    3
+   ],
+   "onset_median_diff_days": 2.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Dang": {
+   "belt": "inner-terai",
+   "season_era_total_mm": 4227.1,
+   "season_live_total_mm": 2761.3,
+   "live_to_era_ratio": 0.6532,
+   "mean_bias_live_minus_era_mm_day": -2.9793,
+   "mae_mm_day": 5.8553,
+   "correlation": 0.6345,
+   "era_wet_day_rate": 0.7459,
+   "live_wet_day_rate": 0.6321,
+   "onset_diff_days_live_minus_era": [
+    3,
+    1,
+    3,
+    74
+   ],
+   "onset_median_diff_days": 3.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Dhankuta": {
+   "belt": "hill",
+   "season_era_total_mm": 7063.9,
+   "season_live_total_mm": 4806.4,
+   "live_to_era_ratio": 0.6804,
+   "mean_bias_live_minus_era_mm_day": -4.5884,
+   "mae_mm_day": 9.3685,
+   "correlation": 0.5606,
+   "era_wet_day_rate": 0.9472,
+   "live_wet_day_rate": 0.8862,
+   "onset_diff_days_live_minus_era": [
+    11,
+    -7,
+    -7,
+    -35
+   ],
+   "onset_median_diff_days": -7.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Dhanusha": {
+   "belt": "terai",
+   "season_era_total_mm": 2999.1,
+   "season_live_total_mm": 3635.2,
+   "live_to_era_ratio": 1.2121,
+   "mean_bias_live_minus_era_mm_day": 1.2929,
+   "mae_mm_day": 5.3006,
+   "correlation": 0.6453,
+   "era_wet_day_rate": 0.6341,
+   "live_wet_day_rate": 0.624,
+   "onset_diff_days_live_minus_era": [
+    -4,
+    -9,
+    -7,
+    41
+   ],
+   "onset_median_diff_days": -5.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Doti": {
+   "belt": "hill",
+   "season_era_total_mm": 6546.8,
+   "season_live_total_mm": 3158.0,
+   "live_to_era_ratio": 0.4824,
+   "mean_bias_live_minus_era_mm_day": -6.8878,
+   "mae_mm_day": 8.8626,
+   "correlation": 0.575,
+   "era_wet_day_rate": 0.8882,
+   "live_wet_day_rate": 0.6545,
+   "onset_diff_days_live_minus_era": [
+    43,
+    3,
+    40
+   ],
+   "onset_median_diff_days": 40,
+   "onset_missed_or_extra_years": 1
+  },
+  "Gulmi": {
+   "belt": "hill",
+   "season_era_total_mm": 6891.7,
+   "season_live_total_mm": 5000.5,
+   "live_to_era_ratio": 0.7256,
+   "mean_bias_live_minus_era_mm_day": -3.8439,
+   "mae_mm_day": 9.5854,
+   "correlation": 0.4997,
+   "era_wet_day_rate": 0.8821,
+   "live_wet_day_rate": 0.8049,
+   "onset_diff_days_live_minus_era": [
+    3,
+    -6,
+    3,
+    6
+   ],
+   "onset_median_diff_days": 3.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Jajarkot": {
+   "belt": "hill",
+   "season_era_total_mm": 5680.0,
+   "season_live_total_mm": 3895.8,
+   "live_to_era_ratio": 0.6859,
+   "mean_bias_live_minus_era_mm_day": -3.6264,
+   "mae_mm_day": 7.1593,
+   "correlation": 0.6209,
+   "era_wet_day_rate": 0.8333,
+   "live_wet_day_rate": 0.75,
+   "onset_diff_days_live_minus_era": [
+    0,
+    0,
+    4,
+    7
+   ],
+   "onset_median_diff_days": 2.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Jhapa": {
+   "belt": "terai",
+   "season_era_total_mm": 5863.0,
+   "season_live_total_mm": 7034.8,
+   "live_to_era_ratio": 1.1999,
+   "mean_bias_live_minus_era_mm_day": 2.3817,
+   "mae_mm_day": 10.9504,
+   "correlation": 0.4511,
+   "era_wet_day_rate": 0.8171,
+   "live_wet_day_rate": 0.8333,
+   "onset_diff_days_live_minus_era": [
+    -3,
+    -6,
+    1,
+    14
+   ],
+   "onset_median_diff_days": -1.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Kailali": {
+   "belt": "terai",
+   "season_era_total_mm": 3607.7,
+   "season_live_total_mm": 3919.3,
+   "live_to_era_ratio": 1.0864,
+   "mean_bias_live_minus_era_mm_day": 0.6333,
+   "mae_mm_day": 6.5976,
+   "correlation": 0.4887,
+   "era_wet_day_rate": 0.5915,
+   "live_wet_day_rate": 0.5976,
+   "onset_diff_days_live_minus_era": [
+    -1,
+    -8,
+    -5,
+    9
+   ],
+   "onset_median_diff_days": -3.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Kanchanpur": {
+   "belt": "terai",
+   "season_era_total_mm": 4040.3,
+   "season_live_total_mm": 4334.2,
+   "live_to_era_ratio": 1.0727,
+   "mean_bias_live_minus_era_mm_day": 0.5974,
+   "mae_mm_day": 7.301,
+   "correlation": 0.5445,
+   "era_wet_day_rate": 0.6077,
+   "live_wet_day_rate": 0.626,
+   "onset_diff_days_live_minus_era": [
+    -1,
+    -7,
+    -4,
+    40
+   ],
+   "onset_median_diff_days": -2.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Kapilvastu": {
+   "belt": "terai",
+   "season_era_total_mm": 3519.8,
+   "season_live_total_mm": 4109.6,
+   "live_to_era_ratio": 1.1676,
+   "mean_bias_live_minus_era_mm_day": 1.1988,
+   "mae_mm_day": 6.9175,
+   "correlation": 0.584,
+   "era_wet_day_rate": 0.5142,
+   "live_wet_day_rate": 0.6077,
+   "onset_diff_days_live_minus_era": [
+    -5,
+    1,
+    -1,
+    2
+   ],
+   "onset_median_diff_days": 0.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Kaski": {
+   "belt": "hill",
+   "season_era_total_mm": 12387.9,
+   "season_live_total_mm": 6110.9,
+   "live_to_era_ratio": 0.4933,
+   "mean_bias_live_minus_era_mm_day": -12.7581,
+   "mae_mm_day": 18.5085,
+   "correlation": 0.4811,
+   "era_wet_day_rate": 0.9106,
+   "live_wet_day_rate": 0.7866,
+   "onset_diff_days_live_minus_era": [
+    50,
+    8
+   ],
+   "onset_median_diff_days": 29.0,
+   "onset_missed_or_extra_years": 2
+  },
+  "Kathmandu": {
+   "belt": "valley",
+   "season_era_total_mm": 7221.0,
+   "season_live_total_mm": 6930.6,
+   "live_to_era_ratio": 0.9598,
+   "mean_bias_live_minus_era_mm_day": -0.5902,
+   "mae_mm_day": 9.1866,
+   "correlation": 0.4829,
+   "era_wet_day_rate": 0.9207,
+   "live_wet_day_rate": 0.8984,
+   "onset_diff_days_live_minus_era": [
+    11,
+    -1,
+    14,
+    2
+   ],
+   "onset_median_diff_days": 6.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Kavrepalanchok": {
+   "belt": "hill",
+   "season_era_total_mm": 7105.8,
+   "season_live_total_mm": 6661.1,
+   "live_to_era_ratio": 0.9374,
+   "mean_bias_live_minus_era_mm_day": -0.9039,
+   "mae_mm_day": 10.2474,
+   "correlation": 0.4776,
+   "era_wet_day_rate": 0.9248,
+   "live_wet_day_rate": 0.8882,
+   "onset_diff_days_live_minus_era": [
+    0,
+    11,
+    3,
+    -6
+   ],
+   "onset_median_diff_days": 1.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Khotang": {
+   "belt": "hill",
+   "season_era_total_mm": 9260.9,
+   "season_live_total_mm": 6943.1,
+   "live_to_era_ratio": 0.7497,
+   "mean_bias_live_minus_era_mm_day": -4.711,
+   "mae_mm_day": 13.589,
+   "correlation": 0.4793,
+   "era_wet_day_rate": 0.9593,
+   "live_wet_day_rate": 0.8638,
+   "onset_diff_days_live_minus_era": [
+    21,
+    -1,
+    0,
+    2
+   ],
+   "onset_median_diff_days": 1.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Lalitpur": {
+   "belt": "valley",
+   "season_era_total_mm": 7221.0,
+   "season_live_total_mm": 6706.1,
+   "live_to_era_ratio": 0.9287,
+   "mean_bias_live_minus_era_mm_day": -1.0465,
+   "mae_mm_day": 8.9124,
+   "correlation": 0.5328,
+   "era_wet_day_rate": 0.9207,
+   "live_wet_day_rate": 0.8882,
+   "onset_diff_days_live_minus_era": [
+    11,
+    3,
+    9,
+    2
+   ],
+   "onset_median_diff_days": 6.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Lamjung": {
+   "belt": "hill",
+   "season_era_total_mm": 6581.0,
+   "season_live_total_mm": 7056.9,
+   "live_to_era_ratio": 1.0723,
+   "mean_bias_live_minus_era_mm_day": 0.9673,
+   "mae_mm_day": 10.2465,
+   "correlation": 0.6215,
+   "era_wet_day_rate": 0.8211,
+   "live_wet_day_rate": 0.8455,
+   "onset_diff_days_live_minus_era": [
+    2,
+    0,
+    0,
+    -5
+   ],
+   "onset_median_diff_days": 0.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Makwanpur": {
+   "belt": "inner-terai",
+   "season_era_total_mm": 5303.5,
+   "season_live_total_mm": 3804.0,
+   "live_to_era_ratio": 0.7173,
+   "mean_bias_live_minus_era_mm_day": -3.0478,
+   "mae_mm_day": 7.6884,
+   "correlation": 0.4335,
+   "era_wet_day_rate": 0.874,
+   "live_wet_day_rate": 0.8008,
+   "onset_diff_days_live_minus_era": [
+    -13,
+    -10,
+    6,
+    76
+   ],
+   "onset_median_diff_days": -2.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Morang": {
+   "belt": "terai",
+   "season_era_total_mm": 4158.7,
+   "season_live_total_mm": 4820.5,
+   "live_to_era_ratio": 1.1591,
+   "mean_bias_live_minus_era_mm_day": 1.3451,
+   "mae_mm_day": 7.8122,
+   "correlation": 0.4644,
+   "era_wet_day_rate": 0.7276,
+   "live_wet_day_rate": 0.7378,
+   "onset_diff_days_live_minus_era": [
+    -9,
+    -17,
+    -26,
+    -24
+   ],
+   "onset_median_diff_days": -20.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Nawalpur": {
+   "belt": "inner-terai",
+   "season_era_total_mm": 6870.3,
+   "season_live_total_mm": 5554.6,
+   "live_to_era_ratio": 0.8085,
+   "mean_bias_live_minus_era_mm_day": -2.6742,
+   "mae_mm_day": 9.8571,
+   "correlation": 0.4511,
+   "era_wet_day_rate": 0.8638,
+   "live_wet_day_rate": 0.7358,
+   "onset_diff_days_live_minus_era": [
+    0,
+    -7,
+    2
+   ],
+   "onset_median_diff_days": 0,
+   "onset_missed_or_extra_years": 1
+  },
+  "Nuwakot": {
+   "belt": "hill",
+   "season_era_total_mm": 8279.0,
+   "season_live_total_mm": 4327.2,
+   "live_to_era_ratio": 0.5227,
+   "mean_bias_live_minus_era_mm_day": -8.0321,
+   "mae_mm_day": 11.1561,
+   "correlation": 0.4898,
+   "era_wet_day_rate": 0.9553,
+   "live_wet_day_rate": 0.7724,
+   "onset_diff_days_live_minus_era": [
+    12,
+    -1,
+    1,
+    57
+   ],
+   "onset_median_diff_days": 6.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Okhaldhunga": {
+   "belt": "hill",
+   "season_era_total_mm": 8316.9,
+   "season_live_total_mm": 4643.4,
+   "live_to_era_ratio": 0.5583,
+   "mean_bias_live_minus_era_mm_day": -7.4665,
+   "mae_mm_day": 10.6522,
+   "correlation": 0.5133,
+   "era_wet_day_rate": 0.9593,
+   "live_wet_day_rate": 0.9228,
+   "onset_diff_days_live_minus_era": [
+    4,
+    -1,
+    4
+   ],
+   "onset_median_diff_days": 4,
+   "onset_missed_or_extra_years": 1
+  },
+  "Palpa": {
+   "belt": "hill",
+   "season_era_total_mm": 6757.1,
+   "season_live_total_mm": 4154.6,
+   "live_to_era_ratio": 0.6148,
+   "mean_bias_live_minus_era_mm_day": -5.2896,
+   "mae_mm_day": 9.4413,
+   "correlation": 0.4706,
+   "era_wet_day_rate": 0.9024,
+   "live_wet_day_rate": 0.8028,
+   "onset_diff_days_live_minus_era": [
+    2,
+    0,
+    6,
+    2
+   ],
+   "onset_median_diff_days": 2.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Parasi": {
+   "belt": "terai",
+   "season_era_total_mm": 3988.9,
+   "season_live_total_mm": 4686.8,
+   "live_to_era_ratio": 1.175,
+   "mean_bias_live_minus_era_mm_day": 1.4185,
+   "mae_mm_day": 7.403,
+   "correlation": 0.4858,
+   "era_wet_day_rate": 0.7683,
+   "live_wet_day_rate": 0.624,
+   "onset_diff_days_live_minus_era": [
+    -1,
+    -1,
+    -1,
+    28
+   ],
+   "onset_median_diff_days": -1.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Parbat": {
+   "belt": "hill",
+   "season_era_total_mm": 7685.9,
+   "season_live_total_mm": 6307.6,
+   "live_to_era_ratio": 0.8207,
+   "mean_bias_live_minus_era_mm_day": -2.8014,
+   "mae_mm_day": 11.2539,
+   "correlation": 0.548,
+   "era_wet_day_rate": 0.8943,
+   "live_wet_day_rate": 0.8577,
+   "onset_diff_days_live_minus_era": [
+    9,
+    6,
+    2,
+    12
+   ],
+   "onset_median_diff_days": 7.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Parsa": {
+   "belt": "terai",
+   "season_era_total_mm": 3380.0,
+   "season_live_total_mm": 4286.8,
+   "live_to_era_ratio": 1.2683,
+   "mean_bias_live_minus_era_mm_day": 1.8431,
+   "mae_mm_day": 6.3472,
+   "correlation": 0.5576,
+   "era_wet_day_rate": 0.6484,
+   "live_wet_day_rate": 0.6768,
+   "onset_diff_days_live_minus_era": [
+    -8,
+    -7,
+    -21,
+    -6
+   ],
+   "onset_median_diff_days": -7.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Pyuthan": {
+   "belt": "hill",
+   "season_era_total_mm": 6261.5,
+   "season_live_total_mm": 4158.5,
+   "live_to_era_ratio": 0.6641,
+   "mean_bias_live_minus_era_mm_day": -4.2744,
+   "mae_mm_day": 8.2829,
+   "correlation": 0.5918,
+   "era_wet_day_rate": 0.8598,
+   "live_wet_day_rate": 0.7764,
+   "onset_diff_days_live_minus_era": [
+    4,
+    0,
+    6,
+    17
+   ],
+   "onset_median_diff_days": 5.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Rautahat": {
+   "belt": "terai",
+   "season_era_total_mm": 3418.5,
+   "season_live_total_mm": 3664.0,
+   "live_to_era_ratio": 1.0718,
+   "mean_bias_live_minus_era_mm_day": 0.499,
+   "mae_mm_day": 5.6555,
+   "correlation": 0.6029,
+   "era_wet_day_rate": 0.6585,
+   "live_wet_day_rate": 0.6179,
+   "onset_diff_days_live_minus_era": [
+    0,
+    -2,
+    6,
+    0
+   ],
+   "onset_median_diff_days": 0.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Rolpa": {
+   "belt": "hill",
+   "season_era_total_mm": 5771.1,
+   "season_live_total_mm": 2665.1,
+   "live_to_era_ratio": 0.4618,
+   "mean_bias_live_minus_era_mm_day": -6.313,
+   "mae_mm_day": 8.5207,
+   "correlation": 0.4556,
+   "era_wet_day_rate": 0.8293,
+   "live_wet_day_rate": 0.7012,
+   "onset_diff_days_live_minus_era": [
+    39,
+    -3,
+    2,
+    46
+   ],
+   "onset_median_diff_days": 20.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Rupandehi": {
+   "belt": "terai",
+   "season_era_total_mm": 3460.8,
+   "season_live_total_mm": 4250.3,
+   "live_to_era_ratio": 1.2281,
+   "mean_bias_live_minus_era_mm_day": 1.6047,
+   "mae_mm_day": 6.888,
+   "correlation": 0.5943,
+   "era_wet_day_rate": 0.6138,
+   "live_wet_day_rate": 0.5874,
+   "onset_diff_days_live_minus_era": [
+    -1,
+    1,
+    -1,
+    2
+   ],
+   "onset_median_diff_days": 0.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Salyan": {
+   "belt": "hill",
+   "season_era_total_mm": 5313.4,
+   "season_live_total_mm": 4323.1,
+   "live_to_era_ratio": 0.8136,
+   "mean_bias_live_minus_era_mm_day": -2.0128,
+   "mae_mm_day": 7.0953,
+   "correlation": 0.5346,
+   "era_wet_day_rate": 0.7825,
+   "live_wet_day_rate": 0.8252,
+   "onset_diff_days_live_minus_era": [
+    2,
+    0,
+    -1,
+    -29
+   ],
+   "onset_median_diff_days": -0.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Saptari": {
+   "belt": "terai",
+   "season_era_total_mm": 3704.7,
+   "season_live_total_mm": 4082.4,
+   "live_to_era_ratio": 1.102,
+   "mean_bias_live_minus_era_mm_day": 0.7677,
+   "mae_mm_day": 6.6526,
+   "correlation": 0.4791,
+   "era_wet_day_rate": 0.7256,
+   "live_wet_day_rate": 0.687,
+   "onset_diff_days_live_minus_era": [
+    16,
+    -8,
+    -18,
+    -2
+   ],
+   "onset_median_diff_days": -5.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Sarlahi": {
+   "belt": "terai",
+   "season_era_total_mm": 3241.6,
+   "season_live_total_mm": 4014.8,
+   "live_to_era_ratio": 1.2385,
+   "mean_bias_live_minus_era_mm_day": 1.5715,
+   "mae_mm_day": 5.9972,
+   "correlation": 0.567,
+   "era_wet_day_rate": 0.6321,
+   "live_wet_day_rate": 0.6606,
+   "onset_diff_days_live_minus_era": [
+    -5,
+    -9,
+    0,
+    -9
+   ],
+   "onset_median_diff_days": -7.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Sindhuli": {
+   "belt": "inner-terai",
+   "season_era_total_mm": 5639.3,
+   "season_live_total_mm": 3394.1,
+   "live_to_era_ratio": 0.6019,
+   "mean_bias_live_minus_era_mm_day": -4.5634,
+   "mae_mm_day": 7.9935,
+   "correlation": 0.4774,
+   "era_wet_day_rate": 0.8638,
+   "live_wet_day_rate": 0.8069,
+   "onset_diff_days_live_minus_era": [
+    1,
+    -9,
+    9,
+    45
+   ],
+   "onset_median_diff_days": 5.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "Siraha": {
+   "belt": "terai",
+   "season_era_total_mm": 2830.7,
+   "season_live_total_mm": 3612.9,
+   "live_to_era_ratio": 1.2763,
+   "mean_bias_live_minus_era_mm_day": 1.5898,
+   "mae_mm_day": 5.1902,
+   "correlation": 0.6628,
+   "era_wet_day_rate": 0.626,
+   "live_wet_day_rate": 0.6321,
+   "onset_diff_days_live_minus_era": [
+    -16,
+    -9,
+    -6,
+    11
+   ],
+   "onset_median_diff_days": -7.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Sunsari": {
+   "belt": "terai",
+   "season_era_total_mm": 4158.7,
+   "season_live_total_mm": 5098.6,
+   "live_to_era_ratio": 1.226,
+   "mean_bias_live_minus_era_mm_day": 1.9104,
+   "mae_mm_day": 7.7868,
+   "correlation": 0.493,
+   "era_wet_day_rate": 0.7276,
+   "live_wet_day_rate": 0.752,
+   "onset_diff_days_live_minus_era": [
+    -3,
+    -15,
+    -26,
+    -31
+   ],
+   "onset_median_diff_days": -20.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Surkhet": {
+   "belt": "inner-terai",
+   "season_era_total_mm": 5708.6,
+   "season_live_total_mm": 3398.3,
+   "live_to_era_ratio": 0.5953,
+   "mean_bias_live_minus_era_mm_day": -4.6957,
+   "mae_mm_day": 8.2526,
+   "correlation": 0.4597,
+   "era_wet_day_rate": 0.6768,
+   "live_wet_day_rate": 0.6992,
+   "onset_diff_days_live_minus_era": [
+    0,
+    3,
+    0,
+    13
+   ],
+   "onset_median_diff_days": 1.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Syangja": {
+   "belt": "hill",
+   "season_era_total_mm": 6750.7,
+   "season_live_total_mm": 5090.4,
+   "live_to_era_ratio": 0.7541,
+   "mean_bias_live_minus_era_mm_day": -3.3746,
+   "mae_mm_day": 10.6616,
+   "correlation": 0.3655,
+   "era_wet_day_rate": 0.8618,
+   "live_wet_day_rate": 0.7785,
+   "onset_diff_days_live_minus_era": [
+    2,
+    6,
+    -7,
+    -31
+   ],
+   "onset_median_diff_days": -2.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Terhathum": {
+   "belt": "hill",
+   "season_era_total_mm": 6334.3,
+   "season_live_total_mm": 7607.3,
+   "live_to_era_ratio": 1.201,
+   "mean_bias_live_minus_era_mm_day": 2.5874,
+   "mae_mm_day": 11.1431,
+   "correlation": 0.4414,
+   "era_wet_day_rate": 0.9309,
+   "live_wet_day_rate": 0.9553,
+   "onset_diff_days_live_minus_era": [
+    -27,
+    -8,
+    -1,
+    -61
+   ],
+   "onset_median_diff_days": -17.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Udayapur": {
+   "belt": "inner-terai",
+   "season_era_total_mm": 3286.5,
+   "season_live_total_mm": 5112.2,
+   "live_to_era_ratio": 1.5555,
+   "mean_bias_live_minus_era_mm_day": 3.7108,
+   "mae_mm_day": 7.8075,
+   "correlation": 0.5393,
+   "era_wet_day_rate": 0.7215,
+   "live_wet_day_rate": 0.7846,
+   "onset_diff_days_live_minus_era": [
+    -1,
+    -28,
+    -27,
+    -46
+   ],
+   "onset_median_diff_days": -27.5,
+   "onset_missed_or_extra_years": 0
+  },
+  "Western Rukum": {
+   "belt": "hill",
+   "season_era_total_mm": 6625.7,
+   "season_live_total_mm": 4656.2,
+   "live_to_era_ratio": 0.7027,
+   "mean_bias_live_minus_era_mm_day": -4.003,
+   "mae_mm_day": 8.1197,
+   "correlation": 0.5552,
+   "era_wet_day_rate": 0.8557,
+   "live_wet_day_rate": 0.7886,
+   "onset_diff_days_live_minus_era": [
+    2,
+    0,
+    -2,
+    6
+   ],
+   "onset_median_diff_days": 1.0,
+   "onset_missed_or_extra_years": 0
+  }
+ },
+ "bias_by_belt": {
+  "hill": {
+   "districts": 25,
+   "live_to_era_ratio": 0.7283,
+   "median_district_ratio": 0.7256,
+   "mean_mae_mm_day": 9.8595,
+   "median_correlation": 0.5346,
+   "onset_median_diff_days": 2,
+   "onset_missed_or_extra_years": 5
+  },
+  "inner-terai": {
+   "districts": 7,
+   "live_to_era_ratio": 0.7552,
+   "median_district_ratio": 0.6601,
+   "mean_mae_mm_day": 8.2041,
+   "median_correlation": 0.4597,
+   "onset_median_diff_days": 0.5,
+   "onset_missed_or_extra_years": 2
+  },
+  "terai": {
+   "districts": 17,
+   "live_to_era_ratio": 1.1913,
+   "median_district_ratio": 1.1999,
+   "mean_mae_mm_day": 6.7908,
+   "median_correlation": 0.5445,
+   "onset_median_diff_days": -4.0,
+   "onset_missed_or_extra_years": 0
+  },
+  "valley": {
+   "districts": 3,
+   "live_to_era_ratio": 0.9322,
+   "median_district_ratio": 0.9287,
+   "mean_mae_mm_day": 9.1246,
+   "median_correlation": 0.5236,
+   "onset_median_diff_days": 5.5,
+   "onset_missed_or_extra_years": 0
+  }
+ },
+ "gate": {
+  "checks": {
+   "skill_7d_positive": true,
+   "corrected_no_worse_7d": true,
+   "ece_7d": true,
+   "era_degradation_7d": true,
+   "belt_floor_7d": false,
+   "skill_14d_positive": true,
+   "corrected_no_worse_14d": false,
+   "ece_14d": true,
+   "era_degradation_14d": true,
+   "belt_floor_14d": true
+  },
+  "passed": false
+ },
+ "source": {
+  "historical": "Open-Meteo Historical Forecast API, models=best_match, daily precipitation_sum, UTC, 2022-2025",
+  "labels": "ERA5-defined onset, existing past-only district models",
+  "correction": "district ERA/live May-Aug ratio shrunk 0.5 to belt, clipped [0.25, 4.0], fit on prior years only"
+ }
+}
