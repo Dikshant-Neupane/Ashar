@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }],
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{app.py,src/**,web/**,data/districts.json,data/models.json,data/era5_daily.json.gz,data/live_correction.json}"
+    }
+  }
+}
