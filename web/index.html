@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashar Window: has the planting rain arrived?</title>
+<meta name="description" content="Approximately calibrated 7 and 14 day probability that Nepal's ERA5-defined monsoon wet spell starts, by district. ERA5 backtest demo, not live, not farmer advice.">
+<style>
+:root{
+  --sidebar:#0e241b;--sidebar2:#1c3a2c;--cream:#f3efe1;--paper:#faf6ea;--panel:#fdfaf0;
+  --ink:#143327;--muted:#5c6b5f;--line:#ddd5bf;--green:#173f2e;--paddy:#4d7c59;
+  --paddy-soft:#e2e6d2;--marigold:#b97e14;--clay:#a94e2c;--focus:#b97e14;
+  --serif:Georgia,'Times New Roman',serif;--sans:Helvetica,Arial,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.45}
+button,input,select{font:inherit}button{cursor:pointer}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-9999px;background:var(--marigold);color:#fff;padding:12px;z-index:20}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+svg.ic{width:15px;height:15px;flex:none;vertical-align:-2px}
+.ic *{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+.shell{display:grid;grid-template-columns:132px minmax(0,1fr)}
+
+/* sidebar: narrow dark rail like the reference */
+.sidebar{background:var(--sidebar);color:#e8e4d2;padding:26px 18px 22px;display:flex;flex-direction:column;height:748px;align-self:start}
+.brand .np{font-family:var(--serif);font-size:36px;line-height:1;color:#f4f1e6}
+.brand .en{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:#b9c4ae;margin-top:9px;line-height:1.75}
+.nav{margin-top:30px;display:grid;gap:6px}
+.nav a{display:flex;align-items:center;gap:9px;color:#cfd8c4;text-decoration:none;padding:9px 11px;border-radius:7px;font-size:14.5px}
+.nav a:hover{background:var(--sidebar2);color:#fff}
+.nav a.active{background:#244636;color:#fff}
+.side-art{margin-top:30px}
+.side-art img{width:100%;height:auto;display:block;opacity:.62;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 98%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 98%)}
+.side-note{font-family:var(--serif);font-style:italic;font-size:15.5px;line-height:1.45;color:#d8dcc8;margin-top:26px}
+.side-foot{margin-top:auto;padding-top:14px;font-size:11.5px;color:#a9bda9;line-height:1.65}
+.side-foot b{color:#f4f1e6}
+
+/* main */
+.main{padding:20px 34px 6px;width:100%;min-width:0;margin:0}
+.hero{position:relative;padding:2px 0 0;min-height:204px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);position:relative;z-index:2}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--ink)}
+.badge{position:absolute;top:0;right:0;z-index:3;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);
+  background:rgba(250,246,234,.88);border-radius:999px;padding:7px 15px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--paddy)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(46px,6.1vw,62px);line-height:1.03;
+  letter-spacing:-.015em;margin:14px 0 0;max-width:560px;position:relative;z-index:2}
+.hero h1 em{font-style:italic}
+.hero p{font-size:14.5px;color:#33473c;max-width:430px;margin:14px 0 0;position:relative;z-index:2}
+.hero-img{position:absolute;right:-34px;top:-26px;width:min(56%,600px);z-index:1;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 18%);mask-image:linear-gradient(to right,transparent,#000 18%)}
+
+/* controls: one compact card, three steps, like the reference */
+.controls{position:relative;z-index:3;background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:15px 18px;margin-top:8px;display:grid;grid-template-columns:minmax(0,190px) minmax(0,258px) minmax(0,1fr);gap:0;
+  box-shadow:0 10px 28px rgba(20,51,39,.07)}
+.step{padding-right:20px;min-width:0}
+.step+.step{border-left:1px solid var(--line);padding-left:20px}
+.step:last-child{padding-right:0}
+.step h2{font-family:var(--serif);font-size:15px;font-weight:600;margin:0 0 10px}
+.step h2 .no{font-weight:400;margin-right:5px}
+label.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+select,input[type=search]{width:100%;min-height:42px;padding:8px 11px;border:1px solid #c9c0a4;border-radius:9px;
+  background:#fffdf6;color:var(--ink);font-size:15px}
+.hint{font-size:11.5px;color:var(--muted);margin:7px 0 0}
+.date-row{display:grid;grid-template-columns:96px 1fr;gap:10px}
+input[type=range]{width:100%;accent-color:var(--green);height:30px;margin:4px 0 0}
+.season-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.play-row{display:flex;gap:14px;margin-top:2px}
+.linkbtn{background:none;border:0;padding:4px 0;color:var(--green);font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.window-row{display:flex;gap:8px;align-items:stretch}
+.segmented{display:flex;flex:1;gap:8px;min-width:0}
+.segmented button{flex:1;min-width:0;min-height:48px;white-space:normal;border:1px solid #c9c0a4;border-radius:9px;background:#fffdf6;color:var(--ink);font-weight:600;font-size:13.5px;padding:6px 4px;line-height:1.2}
+.segmented button small{display:block;font-weight:400;font-size:11.5px;color:var(--muted);margin-top:2px}
+.segmented button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.segmented button[aria-pressed="true"] small{color:#cfe0c8}
+.btn{flex:none;width:104px;min-height:48px;padding:8px 10px;font-size:14px;border:1px solid var(--green);border-radius:9px;background:var(--green);color:#fff;font-weight:600}
+.btn:hover{background:#102f22}
+.run-note{font-size:11px;color:var(--muted);margin:7px 0 0}
+.more{margin-top:16px;font-size:12px;color:#a9bda9}
+.more summary{cursor:pointer;color:#cfd8c4}
+.more-panel{position:fixed;left:146px;bottom:18px;z-index:30;width:min(560px,calc(100vw - 170px));background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 16px 40px rgba(20,51,39,.22);display:grid;gap:10px}
+.more-panel input[type=search]{min-height:38px}
+.more-panel input[type=range]{width:100%}
+
+/* summary + map: no outer card, content on cream like the reference */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-top:22px}
+.summary{display:grid;grid-template-columns:minmax(0,338px) minmax(0,1fr);gap:0;margin-top:16px}
+.answer{padding:2px 28px 2px 0;min-width:0}
+.answer[aria-busy="true"] .answer-body{opacity:.5}
+.answer-body{transition:opacity .16s}
+.kicker{display:flex;align-items:center;gap:12px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+.kicker::before{content:"";width:24px;height:1px;background:var(--ink)}
+.bigprob{font-family:var(--serif);font-size:80px;line-height:1;letter-spacing:-.03em;margin-top:10px}
+.answer-sentence{font-size:17.5px;line-height:1.38;max-width:330px;margin:8px 0 0}
+.delta{display:flex;align-items:center;gap:8px;margin-top:11px;font-size:13.5px;color:#33473c}
+.prob-bar{position:relative;height:9px;background:var(--paddy-soft);border-radius:5px;margin-top:13px;max-width:310px}
+.prob-fill{position:absolute;left:0;top:0;bottom:0;background:var(--green);border-radius:5px}
+.prob-clim{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--marigold);border-radius:2px}
+.prob-scale{display:flex;justify-content:space-between;max-width:310px;font-size:11px;color:var(--muted);margin-top:5px}
+.answer-detail{font-size:11.5px;color:var(--muted);margin:10px 0 0;max-width:310px}
+.state-title{font-family:var(--serif);font-size:42px;line-height:1.05;margin:16px 0 10px}
+.retry{margin-top:16px;min-height:44px}
+.map-panel{padding:2px 0 2px 28px;min-width:0;border-left:1px solid var(--line)}
+.map-head h2{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);margin:0;font-weight:700}
+.map-head p{color:var(--muted);font-size:13px;margin:7px 0 0}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:#33473c}
+.legend span{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.dot.ship{background:var(--paddy)}
+.dot.bias{background:#c9a13b}
+.dot.abstain{background:var(--clay)}
+svg.map{width:100%;height:auto;display:block;margin-top:2px}
+.country{fill:#eef0e0;stroke:#9aa88f;stroke-width:2;stroke-linejoin:round}
+.cell{stroke:#b7bfa4;stroke-width:1.1;cursor:pointer}
+.cell:hover{stroke:var(--ink);stroke-width:2.4}
+.cell:focus{outline:none;stroke:var(--marigold);stroke-width:3}
+.sel-label{fill:#fff;font-size:17px;font-weight:700}
+.map-note{font-size:11.5px;color:var(--muted);margin:8px 0 0}
+
+.lower{padding:0 34px 14px}
+/* calendar */
+.calendar-wrap{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:16px;margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 22px}
+.calendar{padding:0;margin-top:0;background:none;border:0;border-radius:0}
+.calendar h2{font-family:var(--serif);font-weight:500;font-size:27px;margin:0}
+.calendar .sub{color:var(--muted);font-size:13.5px;margin:7px 0 0}
+.track{position:relative;height:60px;margin:22px 8px 0}
+.track-base{position:absolute;left:0;right:0;top:32px;height:5px;background:#e3dcc4;border-radius:3px}
+.track-window{position:absolute;top:32px;height:5px;background:var(--green);border-radius:3px}
+.track-extra{position:absolute;top:32px;height:5px;background:#c9a13b;border-radius:3px}
+.marker{position:absolute;top:0;transform:translateX(-50%);text-align:center;font-size:12px;color:var(--muted);white-space:nowrap;line-height:1.25}
+.marker::after{content:"";display:block;width:3px;height:24px;background:currentColor;margin:4px auto 0;border-radius:2px}
+.marker.today{color:var(--green);font-weight:700}
+.marker.median{color:#8a5f0e;font-weight:700;top:-22px}
+.marker.below{top:50px}
+.marker.below::after{display:none}
+.months{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:2px 8px 0}
+.side-stats{display:grid;gap:12px;align-content:start}
+.stat-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat-card{background:#f7f2e2;border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;gap:16px;align-items:center}
+.stat-card .v{font-family:var(--serif);font-size:34px;line-height:1}
+.stat-card .l{color:var(--muted);font-size:13px;margin-top:4px}
+.stat-card .ic{color:var(--paddy);width:24px;height:24px;flex:none}
+.note-card{background:#f7f2e2;border:1px solid var(--line);border-radius:14px;padding:11px 15px;
+  display:flex;gap:11px;font-size:13px;color:#33473c}
+.note-card .ic{color:var(--paddy);width:20px;height:20px;margin-top:2px}
+
+/* evidence */
+.evidence{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:20px}
+.evidence article{border-left:1px solid #c6bda0;padding-left:16px}
+.evidence h2,.evidence h3{font-family:var(--serif);font-size:18px;font-weight:700;margin:0 0 8px;line-height:1.25}
+.evidence p{color:#33473c;margin:0;font-size:13.5px;line-height:1.45}
+.evidence h3.sub{margin-top:17px}
+
+/* results */
+.results{padding:0 0 8px;margin-top:20px;overflow:hidden}
+.results h2{font-family:var(--serif);font-weight:600;font-size:21px;margin:0;padding:12px 26px 9px;background:#eae3cf;border-bottom:1px solid var(--line)}
+.results .cap{color:var(--muted);font-size:13px;margin:0 0 10px}
+table.proof{width:100%;border-collapse:collapse;font-size:13.5px;table-layout:fixed}
+.proof th,.proof td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.proof th{font-size:12.5px;font-weight:700;background:#f4efe0}
+.proof th:first-child,.proof td:first-child{padding-left:26px}
+.proof th:last-child,.proof td:last-child{padding-right:26px}
+.proof td:first-child{white-space:normal;width:18%}
+.proof td:nth-child(2){width:64%}
+.proof td:last-child,.proof th:last-child{text-align:right;white-space:normal;width:18%}
+
+footer{margin-top:0;background:var(--sidebar);color:#a9bda9;padding:20px 34px 22px;
+  display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:13px;position:relative;overflow:hidden;min-height:86px}
+footer .fbrand{color:#e8e4d2;position:relative;z-index:2}
+footer .fattrib{max-width:340px;text-align:center;position:relative;z-index:2;font-size:12px}
+footer .ftag{font-family:var(--serif);font-style:italic;color:#cfd8c4;position:relative;z-index:2;white-space:nowrap}
+footer .fridge{position:absolute;left:50%;transform:translateX(-50%);bottom:-10px;width:300px;opacity:.32;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 70% 90% at 50% 60%,#000 40%,transparent 98%);mask-image:radial-gradient(ellipse 70% 90% at 50% 60%,#000 40%,transparent 98%)}
+
+@media (max-width:980px){
+  .controls{grid-template-columns:1fr 1fr}
+  .step:last-child{grid-column:1/-1;border-left:0;padding-left:0;margin-top:22px}
+  .summary{display:block}
+  .map-panel{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;margin-top:24px}
+  .answer{padding-right:0}
+  .calendar-wrap{display:block}
+  .side-stats{margin-top:22px}
+  .evidence{display:block}
+  .evidence article{margin-bottom:28px}
+  .hero-img{opacity:.5}
+}
+@media (max-width:760px){
+  .shell{display:block}
+  .sidebar{position:static;height:auto;padding:18px 20px;flex-direction:row;flex-wrap:wrap;align-items:center;gap:14px}
+  .brand .np{font-size:29px}
+  .brand .en{margin-top:2px}
+  .nav{margin:0 0 0 auto;display:flex;gap:2px}
+  .nav a{padding:8px 9px;font-size:13.5px}
+  .side-art,.side-note,.side-foot{display:none}
+  .more{margin:0}
+  .more-panel{left:12px;right:12px;width:auto;bottom:12px}
+  .main{padding:22px 18px 0}
+  .lower{padding:0 18px 14px}
+  .hero{min-height:0}
+  .badge{position:static;margin-top:14px}
+  .hero h1{font-size:45px}
+  .hero-img{position:relative;right:auto;top:auto;width:100%;margin-top:16px}
+  .controls{display:block;padding:20px}
+  .step{padding-right:0}
+  .step+.step{border-left:0;padding-left:0;margin-top:24px}
+  .window-row{flex-wrap:wrap}
+  .window-row .btn{width:100%}
+  .calendar,.results{padding:20px}
+  .bigprob{font-size:78px}
+  footer{padding:22px 18px 26px;flex-direction:column;align-items:flex-start;gap:10px}
+  footer .fattrib{text-align:left}
+  .proof th,.proof td{padding:10px 5px}
+}
+@media (prefers-reduced-motion:reduce){.answer-body{transition:none}}
+</style></head><body>
+<a class="skip" href="#controls">Skip to district and date controls</a>
+<div class="shell">
+
+<aside class="sidebar">
+  <div class="brand"><div class="np" lang="ne">असार</div>
+    <div class="en">Ashar<br>Window</div></div>
+  <nav class="nav" aria-label="Page sections">
+    <a class="active" href="#dashboard"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Dashboard</a>
+    <a href="#insights"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>Insights</a>
+    <a href="#about"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/></svg>About</a>
+  </nav>
+  <div class="side-art" aria-hidden="true"><img src="/web/pagoda.png" alt=""></div>
+  <p class="side-note">Monsoon<br>window<br>for Nepal</p>
+  <details class="more"><summary>More controls</summary>
+  <div class="more-panel">
+    <input id="search" type="search" list="districtNames" placeholder="Search district"
+      autocomplete="off" aria-label="Search district" aria-describedby="searchHint">
+    <datalist id="districtNames"></datalist>
+    <span id="searchHint">or tap the map</span>
+    <input id="season" type="range" min="0" max="61" step="1" value="21"
+      aria-label="Season day from 20 May to 20 July">
+    <span>Season: 20 May – 20 Jul</span>
+    <button class="linkbtn" id="play" type="button" aria-pressed="false">Play the season</button>
+    <button class="linkbtn" id="reset" type="button">Reset</button>
+  </div>
+  </details>
+  <div class="side-foot">
+    <div><b>Backtest only</b></div>
+    <div>ERA5 archive<br>1991–2025<br>52 of 77 answered</div>
+  </div>
+</aside>
+
+<div class="main" id="dashboard">
+  <section class="hero">
+    <div class="eyebrow">Nepal monsoon outlook</div>
+    <h1>Has the <em>planting</em><br>rain arrived?</h1>
+    <p>Choose a district and a day in the season. Ashar estimates the chance the
+    ERA5-defined wet spell starts in the next 7 or 14 days, and refuses where
+    evidence is weak.</p>
+    <img class="hero-img" src="/web/hero.png" alt="" aria-hidden="true">
+  </section>
+
+  <section class="controls" id="controls" aria-label="Choose district, date and horizon">
+    <div class="step">
+      <h2><span class="no">1.</span>Select a district</h2>
+      <label class="sr" for="district">District by province</label>
+      <select id="district"></select>
+    </div>
+
+    <div class="step">
+      <h2><span class="no">2.</span>Choose a date</h2>
+      <div class="date-row">
+        <div><label class="sr" for="year">Year</label><select id="year"></select></div>
+        <div><label class="sr" for="dateSelect">Season day</label><select id="dateSelect"></select></div>
+      </div>
+
+    </div>
+
+    <div class="step">
+      <h2><span class="no">3.</span>Pick a window</h2>
+      <div class="window-row">
+        <div class="segmented" role="group" aria-label="Prediction horizon">
+          <button type="button" id="horizon7" aria-pressed="true">Next 7 days<small>starts by <span id="h7date">17 Jun</span></small></button>
+          <button type="button" id="horizon14" aria-pressed="false">Next 14 days<small>starts by <span id="h14date">24 Jun</span></small></button>
+        </div>
+        <button class="btn" id="run" type="button">Run estimate</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="summary">
+    <div class="answer" id="out" aria-live="polite" aria-busy="false">
+      <div class="answer-body">
+        <div class="kicker">Estimate summary</div>
+        <div class="bigprob num">25%</div>
+        <p class="answer-sentence">chance the ERA5-defined wet spell starts in
+          <strong>Bhaktapur</strong> in the next <strong>7 days</strong></p>
+        <p class="delta"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          2 points below climatology (27%)</p>
+        <div class="prob-bar" role="img" aria-label="25 percent, climatology 27 percent">
+          <div class="prob-fill" style="width:25%"></div><div class="prob-clim" style="left:27%"></div>
+        </div>
+        <div class="prob-scale"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+        <p class="answer-detail">Bagmati · valley · ERA5 bias flagged · usual onset 19 Jun · trained on 1991–2024 only. Not farmer advice.</p>
+      </div>
+    </div>
+
+    <div class="map-panel" aria-labelledby="mapTitle">
+      <div class="map-head">
+        <h2 id="mapTitle">Bhaktapur on the map</h2>
+        <p>Schematic district cells, not surveyed boundaries. Hover or tap.</p>
+      </div>
+      <div class="legend">
+        <span><i class="dot ship"></i>Answered</span>
+        <span><i class="dot bias"></i>ERA5 bias flagged</span>
+        <span><i class="dot abstain"></i>Abstains</span>
+      </div>
+      <svg class="map" id="map" viewBox="0 0 1000 430" role="group"
+        aria-label="Clickable map of Nepal district headquarters"></svg>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="lower">
+  <div class="calendar-wrap" id="insights">
+    <section class="panel calendar" aria-labelledby="seasonTitle" style="margin-top:0">
+      <h2 id="seasonTitle">The window on the season calendar</h2>
+      <p class="sub" id="timelineSub">Bhaktapur: chosen day 10 Jun 2025, usual onset 19 Jun 2025.</p>
+      <div class="track" id="track"></div>
+      <div class="months"><span>May</span><span>Jun</span><span>Jul</span><span>20 Jul</span></div>
+    </section>
+    <div class="side-stats">
+      <div class="stat-cards" id="seasonStats">
+        <div class="stat-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 12 4 20 4c0 9-5 15-13 15M5 19c3-6 7-9 11-11"/></svg><div><div class="v num">25%</div><div class="l">next 7 days</div></div></div>
+        <div class="stat-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><div class="v num">48%</div><div class="l">next 14 days</div></div></div>
+      </div>
+      <div class="note-card">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+        <div><strong>Historical ERA5 monitor.</strong> Answers use rainfall observed through
+        the prior day. The archive is published with a lag.</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="evidence" id="about">
+    <article>
+      <h2>Honest about what it knows</h2>
+      <p>Ashar does not predict tomorrow’s rain amount. It estimates whether the
+      ERA5-defined wet spell is about to cross a district threshold, and refuses
+      where the evidence cannot support the claim.</p>
+    </article>
+    <article>
+      <h3>What counts as onset</h3>
+      <p>The first day on or after 20 May whose trailing 5-day ERA5 total reaches
+      a district threshold. No future-rain condition.</p>
+      <h3 class="sub">How the probability is built</h3>
+      <p>Logistic model on recent trailing rain, blended 50/50 with evolving
+      climatology, recalibrated on earlier years only.</p>
+    </article>
+    <article>
+      <h3>Why 25 districts abstain</h3>
+      <p>21 mountain districts have ERA5 rain that is not credible, up to about
+      8× station rain. Ilam, Mahottari, Panchthar and Tanahun showed no skill.</p>
+    </article>
+  </section>
+
+  <section class="panel results">
+    <h2>Detailed results</h2>
+    <table class="proof">
+      <thead><tr><th>Result</th><th>What it means</th><th>Horizon</th></tr></thead>
+      <tbody>
+        <tr><td class="num">+0.051</td><td>Brier skill against evolving climatology</td><td>7 days</td></tr>
+        <tr><td class="num">+0.043</td><td>Brier skill against evolving climatology</td><td>14 days</td></tr>
+        <tr><td class="num">0.79 / 0.82</td><td>AUC, ranking onset above non-onset windows</td><td>7d / 14d</td></tr>
+        <tr><td class="num">52 of 77</td><td>Districts answered; rest abstain with a reason</td><td>all</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</div>
+  <footer>
+    <span class="fbrand">Ashar Window &nbsp;•&nbsp; ERA5 monsoon backtest</span>
+    <span class="fattrib">Open-Meteo ERA5 archive, CC BY 4.0 · reanalysis, not station rain</span>
+    <span class="ftag">Honest windows, stated limits.</span>
+    <img class="fridge" src="/web/footer-ridge.png" alt="" aria-hidden="true">
+  </footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const sel=$('district'), out=$('out'), map=$('map');
+let districts=[], selected='Bhaktapur', horizon=7, timer=null, lastResult=null, requestNo=0;
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function seasonDate(){return new Date(Date.UTC(+$('year').value,4,20)+(+$('season').value)*86400000)}
+function iso(d){return d.toISOString().slice(0,10)}
+function fmt(d){return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`}
+function fmtShort(d){return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`}
+function addDays(d,n){return new Date(d.getTime()+n*86400000)}
+function pct(p){return Math.round(p*100)}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const INFO='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>';
+
+const OUTLINE=[[80.05,30.45],[80.9,30.15],[81.9,30.35],[82.9,30.05],[83.9,29.65],
+[84.9,29.25],[85.9,28.75],[86.9,28.35],[87.9,28.05],[88.15,27.85],[88.12,26.95],
+[87.6,26.42],[86.6,26.42],[85.7,26.55],[84.7,26.9],[83.8,27.2],[82.9,27.75],
+[82.0,27.95],[81.2,28.25],[80.55,28.55],[80.1,28.9],[80.2,29.65],[80.05,30.45]];
+const PROVINCES=[['Sudurpashchim',80.7,29.35],['Karnali',82.3,29.15],['Lumbini',82.9,27.95],
+['Gandaki',84.1,28.65],['Bagmati',85.6,27.95],['Madhesh',86.2,26.95],['Koshi',87.35,27.55]];
+function proj(lon,lat){return[(lon-79.85)/8.55*1000,(30.62-lat)/4.42*430]}
+
+function clipHalf(poly,ax,ay,bx,by){
+  // keep the side of the perpendicular bisector closer to (ax,ay)
+  const mx=(ax+bx)/2,my=(ay+by)/2,dx=bx-ax,dy=by-ay,out=[];
+  for(let i=0;i<poly.length;i++){
+    const[x1,y1]=poly[i],[x2,y2]=poly[(i+1)%poly.length];
+    const d1=(x1-mx)*dx+(y1-my)*dy, d2=(x2-mx)*dx+(y2-my)*dy;
+    if(d1<=0)out.push([x1,y1]);
+    if((d1<0)!==(d2<0)){const t=d1/(d1-d2);out.push([x1+(x2-x1)*t,y1+(y2-y1)*t])}
+  }
+  return out;
+}
+function renderMap(){
+  const pts=districts.map(d=>({d,xy:proj(d.lon,d.lat)}));
+  let h=`<polygon class="country" fill="#eef0e0" stroke="#9aa88f" stroke-width="2" stroke-linejoin="round" points="${OUTLINE.map(p=>proj(p[0],p[1]).join(',')).join(' ')}"/>`;
+  h+='<clipPath id="npclip"><polygon points="'+OUTLINE.map(p=>proj(p[0],p[1]).join(',')).join(' ')+'"/></clipPath><g clip-path="url(#npclip)">';
+  pts.forEach(({d,xy})=>{
+    let poly=[[-60,-60],[1060,-60],[1060,490],[-60,490]];
+    pts.forEach(o=>{if(o.d!==d&&poly.length)poly=clipHalf(poly,xy[0],xy[1],o.xy[0],o.xy[1])});
+    if(!poly.length)return;
+    const isSel=d.name===selected;
+    const fill=isSel?'#1d4d38':(!d.ship?'#f2e7da':(d.bias_flag?'#f0ead6':'#e9edda'));
+    h+=`<polygon class="cell" fill="${fill}" stroke="#b7bfa4" stroke-width="1.1" data-name="${esc(d.name)}"
+      points="${poly.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ')}" tabindex="0" role="button"
+      aria-label="${esc(d.name)} district${d.ship?'':' (abstains)'}"><title>${esc(d.name)}</title></polygon>`;
+  });
+  h+='</g>';
+  const selD=districts.find(d=>d.name===selected);
+  if(selD){
+    const[x,y]=proj(selD.lon,selD.lat),w=selD.name.length*11+26;
+    const rx=Math.max(4,Math.min(1000-w-4,x+18));
+    h+=`<rect x="${rx}" y="${y-46}" width="${w}" height="32" rx="7" fill="#173f2e"/>
+        <text class="sel-label" fill="#ffffff" x="${rx+w/2}" y="${y-24}" text-anchor="middle">${esc(selD.name)}</text>`;
+  }
+  map.innerHTML=h;
+  map.querySelectorAll('.cell').forEach(pt=>{
+    const choose=()=>selectDistrict(pt.dataset.name);
+    pt.addEventListener('click',choose);
+    pt.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose()}});
+  });
+  $('mapTitle').textContent=`${selected} on the map`;
+}
+function selectDistrict(name){selected=name;sel.value=name;$('search').value=name;renderMap();check()}
+
+function renderAnswer(j){
+  lastResult=j;
+  if(j.state==='waiting'){
+    const p=j[`p_onset_${horizon}d`], clim=j[`climatology_${horizon}d`];
+    const delta=pct(p)-pct(clim);
+    const median=j.median_onset_date?fmtShort(new Date(j.median_onset_date+'T00:00:00Z')):'—';
+    out.innerHTML=`<div class="answer-body">
+      <div class="kicker">Estimate summary</div>
+      <div class="bigprob num">${pct(p)}%</div>
+      <p class="answer-sentence">chance the ERA5-defined wet spell starts in
+        <strong>${esc(j.district)}</strong> in the next <strong>${horizon} days</strong></p>
+      <p class="delta">${INFO} ${Math.abs(delta)} points ${delta>=0?'above':'below'} climatology (${pct(clim)}%)</p>
+      <div class="prob-bar" role="img" aria-label="${pct(p)} percent, climatology ${pct(clim)} percent">
+        <div class="prob-fill" style="width:${pct(p)}%"></div>
+        <div class="prob-clim" style="left:${pct(clim)}%"></div></div>
+      <div class="prob-scale"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+      <p class="answer-detail">${esc(j.province)} · ${esc(j.belt)}${j.bias_flag?' · ERA5 bias flagged':''} · usual onset ${median} · trained on ${esc(j.trained_years)} only. Not farmer advice.</p></div>`;
+  }else if(j.state==='onset-already'){
+    out.innerHTML=`<div class="answer-body">
+      <div class="kicker">Estimate summary</div>
+      <div class="state-title">Onset already started</div>
+      <p class="answer-sentence">ERA5-defined onset for ${esc(j.district)} was
+      <strong>${esc(j.onset_date)}</strong>. Move the season slider earlier to see the window before it.</p>
+      <p class="answer-detail">Backtest, not farmer advice.</p></div>`;
+  }else{
+    out.innerHTML=`<div class="answer-body">
+      <div class="kicker">Estimate summary</div>
+      <div class="state-title">${j.state==='abstain'?'Ashar abstains here':'Pre-season'}</div>
+      <p class="answer-sentence">${esc(j.reason||'')}</p>
+      <p class="answer-detail">That refusal is part of the product: no probability is shown
+      where the evidence cannot carry one. Try a Terai or valley district on the map.</p></div>`;
+  }
+  renderTimeline(j);
+}
+function renderError(message){
+  out.innerHTML=`<div class="answer-body">
+    <div class="kicker">Estimate summary</div>
+    <div class="state-title">Could not answer</div>
+    <p class="answer-sentence">${esc(message)}</p>
+    <button class="btn retry" type="button" id="retry">Try again</button></div>`;
+  $('retry').onclick=check;
+  renderTimeline(null);
+}
+function renderTimeline(j){
+  const today=seasonDate(), start=new Date(Date.UTC(today.getUTCFullYear(),4,20));
+  const pos=d=>Math.max(0,Math.min(100,(d-start)/86400000/61*100));
+  const d7=addDays(today,7), d14=addDays(today,14);
+  const median=j&&j.median_onset_date?new Date(j.median_onset_date+'T00:00:00Z'):null;
+  $('h7date').textContent=fmtShort(d7); $('h14date').textContent=fmtShort(d14);
+  $('track').innerHTML=`
+    <div class="track-base"></div>
+    <div class="track-extra" style="left:${pos(today)}%;width:${pos(d14)-pos(today)}%"></div>
+    <div class="track-window" style="left:${pos(today)}%;width:${pos(d7)-pos(today)}%"></div>
+    <div class="marker today" style="left:${pos(today)}%">chosen<br>${fmtShort(today)}</div>
+    <div class="marker below" style="left:${pos(d7)}%">+7d<br>${fmtShort(d7)}</div>
+    <div class="marker below" style="left:${pos(d14)}%">+14d<br>${fmtShort(d14)}</div>
+    ${median?`<div class="marker median" style="left:${pos(median)}%">usual onset<br>${fmtShort(median)}</div>`:''}`;
+  const waiting=j&&j.state==='waiting';
+  $('seasonStats').innerHTML=`
+    <div class="stat-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 12 4 20 4c0 9-5 15-13 15M5 19c3-6 7-9 11-11"/></svg><div><div><div class="v num">${waiting?pct(j.p_onset_7d)+'%':'—'}</div><div class="l">next 7 days</div></div></div></div>
+    <div class="stat-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><div class="v num">${waiting?pct(j.p_onset_14d)+'%':'—'}</div><div class="l">next 14 days</div></div></div>`;
+  $('timelineSub').textContent=waiting
+    ?`${selected}: chosen day ${fmt(today)}, usual onset ${median?fmt(median):'not shown'}.`
+    :`${selected}: no probability window for this state; the calendar still shows the chosen day.`;
+}
+
+async function check(){
+  const mine=++requestNo, d=seasonDate();
+  $('season').setAttribute('aria-valuetext',fmt(d));
+  $('dateSelect').value=String($('season').value);
+  [...$('dateSelect').options].forEach((o,i)=>{
+    o.textContent=fmtShort(new Date(Date.UTC(+$('year').value,4,20)+i*86400000))+' '+$('year').value});
+  out.setAttribute('aria-busy','true');
+  try{
+    const r=await fetch(`/api/predict?district=${encodeURIComponent(selected)}&date=${iso(d)}`);
+    const j=await r.json();
+    if(mine!==requestNo)return;
+    if(!r.ok){renderError(j.error||`Server returned ${r.status}.`);return}
+    renderAnswer(j);
+  }catch(e){
+    if(mine===requestNo)renderError('The preview server is not reachable. Start it and try again.');
+  }finally{
+    if(mine===requestNo)out.setAttribute('aria-busy','false');
+  }
+}
+function setHorizon(h){
+  horizon=h;
+  $('horizon7').setAttribute('aria-pressed',String(h===7));
+  $('horizon14').setAttribute('aria-pressed',String(h===14));
+  if(lastResult)renderAnswer(lastResult);
+}
+$('horizon7').onclick=()=>setHorizon(7);
+$('horizon14').onclick=()=>setHorizon(14);
+$('run').onclick=check;
+
+function stopPlay(){
+  if(timer){clearInterval(timer);timer=null;$('play').textContent='Play the season';
+    $('play').setAttribute('aria-pressed','false')}
+}
+$('play').onclick=()=>{
+  if(timer){stopPlay();return}
+  if(+$('season').value>=61)$('season').value=0;
+  $('play').textContent='Pause';$('play').setAttribute('aria-pressed','true');
+  timer=setInterval(()=>{const s=$('season');
+    if(+s.value>=61){stopPlay();return}
+    s.value=+s.value+1;check()},650);
+};
+$('reset').onclick=()=>{stopPlay();$('year').value='2025';
+for(let i=0;i<=61;i++){
+  const d=new Date(Date.UTC(2025,4,20)+i*86400000);
+  const o=document.createElement('option');o.value=i;o.textContent=fmtShort(d)+' 2025';
+  $('dateSelect').appendChild(o);
+}
+$('dateSelect').value='21';
+$('dateSelect').addEventListener('change',e=>{stopPlay();$('season').value=e.target.value;check()});$('season').value=21;
+  setHorizon(7);selectDistrict('Bhaktapur')};
+$('season').addEventListener('input',()=>{stopPlay();check()});
+$('year').addEventListener('change',check);
+sel.addEventListener('change',()=>selectDistrict(sel.value));
+$('search').addEventListener('input',e=>{
+  const q=e.target.value.trim().toLowerCase(); if(q.length<2)return;
+  const hit=districts.find(d=>d.name.toLowerCase()===q)
+    ||districts.find(d=>d.name.toLowerCase().startsWith(q))
+    ||districts.find(d=>d.name.toLowerCase().includes(q));
+  if(hit&&hit.name!==selected)selectDistrict(hit.name);
+});
+
+for(let y=2025;y>=2011;y--){
+  const o=document.createElement('option');o.value=y;o.textContent=y;$('year').appendChild(o);
+}
+$('year').value='2025';
+for(let i=0;i<=61;i++){
+  const d=new Date(Date.UTC(2025,4,20)+i*86400000);
+  const o=document.createElement('option');o.value=i;o.textContent=fmtShort(d)+' 2025';
+  $('dateSelect').appendChild(o);
+}
+$('dateSelect').value='21';
+$('dateSelect').addEventListener('change',e=>{stopPlay();$('season').value=e.target.value;check()});
+
+fetch('/api/districts').then(r=>r.json()).then(ds=>{
+  districts=ds;
+  const byProv={};
+  ds.forEach(d=>{(byProv[d.province]=byProv[d.province]||[]).push(d);
+    const o=document.createElement('option');o.value=d.name;$('districtNames').appendChild(o)});
+  Object.keys(byProv).sort().forEach(prov=>{
+    const g=document.createElement('optgroup');g.label=prov;
+    byProv[prov].forEach(d=>{const o=document.createElement('option');o.value=d.name;
+      o.textContent=d.name+(d.ship?'':' (abstains)');g.appendChild(o)});
+    sel.appendChild(g);
+  });
+  sel.value=selected;$('search').value=selected;renderMap();check();
+}).catch(()=>renderError('District list could not load. Is the server running?'));
+</script></body></html>
