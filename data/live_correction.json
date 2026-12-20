@@ -1,0 +1,585 @@
+{
+ "fit_years": [
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "for_prediction_year": 2026,
+ "method": "district ERA/live May-Aug ratio shrunk 0.5 to belt, clipped [0.25, 4.0], fit on prior years only",
+ "gate_passed": false,
+ "factors": {
+  "Achham": {
+   "factor": 1.137349,
+   "district_ratio": 0.901733,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Arghakhanchi": {
+   "factor": 1.442086,
+   "district_ratio": 1.511205,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Baglung": {
+   "factor": 1.20235,
+   "district_ratio": 1.031733,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Baitadi": {
+   "factor": 1.288448,
+   "district_ratio": 1.20393,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Banke": {
+   "factor": 0.843975,
+   "district_ratio": 0.848547,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Bara": {
+   "factor": 0.788439,
+   "district_ratio": 0.737476,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Bardiya": {
+   "factor": 0.804322,
+   "district_ratio": 0.769241,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Bhaktapur": {
+   "factor": 1.087691,
+   "district_ratio": 1.102599,
+   "belt_ratio": 1.072783,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Bhojpur": {
+   "factor": 1.65629,
+   "district_ratio": 1.939614,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Chitwan": {
+   "factor": 1.41957,
+   "district_ratio": 1.514951,
+   "belt_ratio": 1.324189,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Dadeldhura": {
+   "factor": 1.243964,
+   "district_ratio": 1.114961,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Dailekh": {
+   "factor": 1.271764,
+   "district_ratio": 1.170562,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Dang": {
+   "factor": 1.427513,
+   "district_ratio": 1.530837,
+   "belt_ratio": 1.324189,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Dhankuta": {
+   "factor": 1.421326,
+   "district_ratio": 1.469686,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Dhanusha": {
+   "factor": 0.832209,
+   "district_ratio": 0.825017,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Doti": {
+   "factor": 1.723025,
+   "district_ratio": 2.073084,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Gulmi": {
+   "factor": 1.375584,
+   "district_ratio": 1.378202,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Jajarkot": {
+   "factor": 1.415473,
+   "district_ratio": 1.45798,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Jhapa": {
+   "factor": 0.836415,
+   "district_ratio": 0.833428,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Kailali": {
+   "factor": 0.879949,
+   "district_ratio": 0.920496,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Kanchanpur": {
+   "factor": 0.885796,
+   "district_ratio": 0.93219,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Kapilvastu": {
+   "factor": 0.847942,
+   "district_ratio": 0.856482,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Kaski": {
+   "factor": 1.700074,
+   "district_ratio": 2.027181,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Kathmandu": {
+   "factor": 1.057342,
+   "district_ratio": 1.041901,
+   "belt_ratio": 1.072783,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Kavrepalanchok": {
+   "factor": 1.219864,
+   "district_ratio": 1.066761,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Khotang": {
+   "factor": 1.353397,
+   "district_ratio": 1.333828,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Lalitpur": {
+   "factor": 1.074782,
+   "district_ratio": 1.076781,
+   "belt_ratio": 1.072783,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Lamjung": {
+   "factor": 1.152764,
+   "district_ratio": 0.932562,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Makwanpur": {
+   "factor": 1.35919,
+   "district_ratio": 1.39419,
+   "belt_ratio": 1.324189,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Morang": {
+   "factor": 0.851057,
+   "district_ratio": 0.862711,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Nawalpur": {
+   "factor": 1.280528,
+   "district_ratio": 1.236867,
+   "belt_ratio": 1.324189,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Nuwakot": {
+   "factor": 1.643106,
+   "district_ratio": 1.913246,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Okhaldhunga": {
+   "factor": 1.582045,
+   "district_ratio": 1.791123,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Palpa": {
+   "factor": 1.49969,
+   "district_ratio": 1.626414,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Parasi": {
+   "factor": 0.845247,
+   "district_ratio": 0.851092,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Parbat": {
+   "factor": 1.29574,
+   "district_ratio": 1.218514,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Parsa": {
+   "factor": 0.813935,
+   "district_ratio": 0.788467,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Pyuthan": {
+   "factor": 1.439339,
+   "district_ratio": 1.505711,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Rautahat": {
+   "factor": 0.886199,
+   "district_ratio": 0.932997,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Rolpa": {
+   "factor": 1.7692,
+   "district_ratio": 2.165435,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Rupandehi": {
+   "factor": 0.826825,
+   "district_ratio": 0.814248,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Salyan": {
+   "factor": 1.301019,
+   "district_ratio": 1.229072,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Saptari": {
+   "factor": 0.873442,
+   "district_ratio": 0.907481,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Sarlahi": {
+   "factor": 0.823407,
+   "district_ratio": 0.807413,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Sindhuli": {
+   "factor": 1.492845,
+   "district_ratio": 1.661501,
+   "belt_ratio": 1.324189,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Siraha": {
+   "factor": 0.81145,
+   "district_ratio": 0.783498,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Sunsari": {
+   "factor": 0.827529,
+   "district_ratio": 0.815655,
+   "belt_ratio": 0.839402,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Surkhet": {
+   "factor": 1.502014,
+   "district_ratio": 1.67984,
+   "belt_ratio": 1.324189,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Syangja": {
+   "factor": 1.349565,
+   "district_ratio": 1.326163,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Terhathum": {
+   "factor": 1.102814,
+   "district_ratio": 0.832661,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Udayapur": {
+   "factor": 0.983531,
+   "district_ratio": 0.642874,
+   "belt_ratio": 1.324189,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "Western Rukum": {
+   "factor": 1.397975,
+   "district_ratio": 1.422984,
+   "belt_ratio": 1.372966,
+   "fit_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  }
+ }
+}
